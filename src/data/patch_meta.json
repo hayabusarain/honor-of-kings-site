@@ -1,5 +1,25 @@
 [
   {
+    "version": "12月3日アップデートのお知らせ",
+    "change_type": "adjust",
+    "hero_name": "Server Update 12/3",
+    "hero_name_en": "Server Update 12/3",
+    "summary": "孫悟空・ミーユエ・エリンのスキルを作り直し、鬼谷子・タイガー・溟月を上げ、アタ・李白を下げる",
+    "details": [
+      "孫悟空はスキル2が分身でダメージを入れる技に。残りHP15%未満のミニオンとモンスターを倒せ、パッシブには筋斗雲での帰還が付く",
+      "ミーユエはスキル2の鎖が周りの敵にも連鎖し、つながった1体ごとにHPが戻る",
+      "エリンは強化通常攻撃と奥義の倍率が少し上がり、奥義の最中にスキル1を使える",
+      "鬼谷子はスキル2が1割増、タイガーはパッシブが追加物理攻撃で伸びる形に。溟月は11月17日に下がった駿足と流光のダメージが一部戻る",
+      "アタはスキル1が約5%、李白はスキル2が1割弱下がる",
+      "阿軻のレジェンドスキン「羅刹」が12月4日から。初週は20%割引"
+    ],
+    "id": "patch_meta_12_3",
+    "prediction_ja": "【12月3日アップデート メタ分析】\n今回は8体の調整で、そのうち孫悟空・ミーユエ・エリンの3体はスキルの仕組みに手が入っています。\n\n下げられた2体は、どちらも勝率上位でした。**アタ**はクラッシュ30体で1位の53.75%、**李白**はジャングル27体で4位の53.16%です（いずれも2026-11-06取得の公式統計）。下げ幅はアタが約5%、李白が1割弱で、どちらも1つのスキルだけの調整です。\n\n数値を上げた3体は、勝率か出現率がレーンの下のほうにいました。**溟月**はミッド27体で勝率26位、**鬼谷子**はローム18体で出現率18位の0.19%、**タイガー**はジャングル27体で出現率24位です。溟月は11月17日に駿足と流光のダメージを下げられたばかりで、今回はその一部を戻す形になりました。\n\n仕組みが変わった3体のうち、**孫悟空**はジャングルで出現率2位の1.17%と、よく使われているヒーローです。スキル2の移動速度増加が分身のダメージに置き換わったので、使い勝手は大きく変わります。**ミーユエ**はスキル2で複数の敵とつながって回復できるようになり、**エリン**は倍率の小さな上乗せが中心です。\n\n公式の統計は、まだ11月6日のものです。11月17日と今回の調整がどう出るかは、統計を取り込んでから確かめます。",
+    "prediction_en": "[December 3 Update - Meta Analysis]\nThis update adjusts eight heroes, and three of them, Wukong, Mi Yue and Erin, get changes to how their skills work.\n\nBoth nerfed heroes ranked near the top for win rate: **Ata** 1st of 30 clash heroes at 53.75% and **Li Bai** 4th of 27 jungle heroes at 53.16% (both official statistics retrieved 2026-11-06). Ata loses about 5% and Li Bai a little under 10%, each on a single skill.\n\nThe three heroes with stat buffs sat low in their lanes for win rate or pick rate. **Haya** was 26th of 27 mid heroes in win rate, **Guiguzi** 18th of 18 roam heroes in pick rate at 0.19%, and **Pei** 24th of 27 jungle heroes in pick rate. Haya's Crescent Wave and Wayward Rays damage was cut on November 17, and this update gives part of it back.\n\nOf the three reworked heroes, **Wukong** is a popular pick, 2nd in jungle pick rate at 1.17%. Skill 2 trades its Movement Speed boost for Body Double damage, so he plays quite differently. **Mi Yue** can now link to several enemies with Skill 2 and heal from each, while **Erin** mostly gets small ratio increases.\n\nThe official statistics still date from November 6. How the November 17 and December 3 changes play out will be checked once new statistics are imported.",
+    "created_at": "2026-12-03T00:00:00.000Z",
+    "version_en": "December 3 Update"
+  },
+  {
     "version": "11月17日アップデートのお知らせ",
     "change_type": "adjust",
     "hero_name": "Server Update 11/17",

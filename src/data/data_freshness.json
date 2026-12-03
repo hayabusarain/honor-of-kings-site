@@ -2,7 +2,7 @@
   "_comment": "掲載データの鮮度と出所を1か所にまとめたもの。データを更新したらここも必ず直す。表示側はこのファイルだけを参照する。",
   "site": {
     "_comment": "サイト全体の最終更新日。解説の加筆やページ追加など、統計の取得とは関係のない更新もここに含める。トップのバッジと、再訪時の赤点（TabBar）がこれを見る。統計の取得日（campStats.updatedAt）とは別物なので混同しないこと。掲載内容を変えたらプッシュ前に `npm run touch:updated` で当日に上げる。上げ忘れは npm run audit が落とす。",
-    "lastUpdated": "2026-11-18"
+    "lastUpdated": "2026-12-03"
   },
   "campStats": {
     "updatedAt": "2026-11-06",
@@ -25,12 +25,19 @@
       "171",
       "112",
       "585",
-      "547"
+      "547",
+      "167",
+      "121",
+      "155",
+      "189",
+      "502",
+      "556",
+      "131"
     ],
-    "patchBasisPatchJa": "11月17日アップデート",
-    "patchBasisPatchEn": "the November 17 update",
-    "patchBasisJa": "11月17日アップデートの調整対象であるバタフライ・扁鵲・溟月・イージス・韓信・張飛・魯班7号・元流の子（サポート）・ルアンナの9体は、勝率・出現率・BAN率が調整前のものです。",
-    "patchBasisEn": "Butterfly, Dr Bian, Haya, Dunshan, Han Xin, Zhang Fei, Luban No.7, Flowborn (Roamer) and Luara are adjusted in the November 17 update, so their win, pick and ban rates here predate that change.",
+    "patchBasisPatchJa": "11月17日か12月3日のアップデート",
+    "patchBasisPatchEn": "the November 17 or December 3 update",
+    "patchBasisJa": "11月17日アップデートでバタフライ・扁鵲・溟月・イージス・韓信・張飛・魯班7号・元流の子（サポート）・ルアンナが、12月3日アップデートで孫悟空・ミーユエ・エリン・鬼谷子・タイガー・溟月・アタ・李白が調整されました。この16体は、勝率・出現率・BAN率が調整前のものです。",
+    "patchBasisEn": "Butterfly, Dr Bian, Haya, Dunshan, Han Xin, Zhang Fei, Luban No.7, Flowborn (Roamer) and Luara are adjusted in the November 17 update, and Wukong, Mi Yue, Erin, Guiguzi, Pei, Haya, Ata and Li Bai in the December 3 update. Win, pick and ban rates for these 16 heroes predate those changes.",
     "noteJa": "Tier・勝率・出現率・BAN率はここから取得しています。常時最新とは限りません。",
     "noteEn": "Tier, win rate, pick rate and ban rate come from here. Figures may lag the live game."
   },
@@ -45,8 +52,8 @@
   "skillData": {
     "sourceJa": "ゲーム内表示（グローバル版）",
     "sourceEn": "the in-game display (Global)",
-    "pendingPatchJa": "11月17日アップデート",
-    "pendingPatchEn": "the November 17 update",
+    "pendingPatchJa": "11月17日か12月3日のアップデート",
+    "pendingPatchEn": "the November 17 or December 3 update",
     "_pendingHeroIds": "上のパッチのうち、まだ書き起こしが済んでいないヒーロー。ここに載っているページだけ反映待ちの注記を出す。全部済んだら空配列にする。",
     "pendingHeroIds": [
       "646",
@@ -57,7 +64,14 @@
       "171",
       "112",
       "585",
-      "547"
+      "547",
+      "167",
+      "121",
+      "155",
+      "189",
+      "502",
+      "556",
+      "131"
     ],
     "_removedRatings": "skills/ja.json の stats（survival / attack / skill / difficulty、各1〜10）は、2026-09-07 に「公式の能力評価」欄ごと表示を廃止した。理由は出所を示せないこと。初回コミット（2026-06-22）から入ったまま94体が一度も更新されておらず、取得手順の記録が docs にも scratch にもスクリプトにも無く、公式 HoK Camp の getherodataall にも該当フィールドが無い（2026-09-07 に全キーを走査して確認）。さらに8体は skill か attack が 0（実機では起こりえない値で、これも初日から同じ）、19体は stats ごと欠落していて、116体中30体が壊れていた。運営者もこの4軸に相当するゲーム内画面に心当たりが無い。データ行自体は不可侵扱いのため skills/ja.json に残してあるが、**どこからも参照していない。復活させるなら、まず実機のどの画面から取るのかを確定すること。**",
     "noteJa": "スキルの数値と説明文はゲーム内表示を書き起こしたものです。パッチ直後は反映までに時間差が出ます。",
