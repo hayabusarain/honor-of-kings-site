@@ -10,6 +10,11 @@
  * 公式の説明は当サイトでは見つけていない（HoK Camp の画面や公式サイトを網羅的に調べたわけではない）。だから掲載文では「推定」と書き、
  * 「公表していない」とは書かない（確かめていない不在を言い切らない）。
  * 統計を取り直すたびに npm run audit の検査33がこの規則で今の Tier が再現できるかを確かめ、崩れたら落ちる（説明文を直す合図）。
+ * 11/27 版（120体）では4体が合わなかった。A/B の境目の大喬・女媧と、B/C の境目の太公望・フロレンティーノで、
+ * どちらも隣どうしの上下が入れ替わっている。値の差は公開値（小数2桁）で 0.005 と 0。丸める前の公式の値（4桁）で並べても
+ * 同じ4体が合わず、BAN率の重みをどう変えても2組を同時には説明できない（片方は 0.446 未満、もう片方は 0.501 超が要る）。
+ * 公式は公開値より細かい値か、別の要素も見ていると考えられる（未確認）。そこで説明文は一致した体数を数えて出し、
+ * 検査33は「合わない体が段の境目の隣どうしで、値の差が 0.01 以下」なら警告にとどめ、それ以外の食い違いは落とす。
  *
  * 当サイトの Tier（OP〜D）は、公式の基準に勝率を加えたもの（2026-11-02、運営者の判断）。
  * 1. 公式の基準（出現率 + BAN率 × 0.5）の順位と、勝率の順位を取る
@@ -58,6 +63,29 @@ export type TierStatInput = { id: string; win: number; pick: number; ban: number
 /** 公式の基準の値（出現率 + BAN率 × 0.5）。大きいほど上 */
 export function officialScore(e: { pick: number; ban: number }): number {
   return e.pick + OFFICIAL_BAN_WEIGHT * e.ban;
+}
+
+/** 段の境目で「値がほぼ同じ」とみなす差（公開値の単位はパーセント、小数2桁）。説明文と検査33が使う */
+export const OFFICIAL_NEAR_TIE = 0.01;
+
+export type OfficialTierInput = { id: string; pick: number; ban: number; tier: string };
+
+/**
+ * 公式の基準の値の大きい順に並べ、公式の Tier の体数で上から切ったとき、公式の Tier と合わない体。
+ * 同じ値は id の順で並べる（Tier表と検査33で結果が同じになるように）。
+ * rank は並べた順（0始まり）、ruleTier は規則で付く段
+ */
+export function officialTierMismatches<T extends OfficialTierInput>(entries: T[]): { entry: T; rank: number; ruleTier: OfficialTier }[] {
+  const sorted = [...entries].sort((a, b) => officialScore(b) - officialScore(a) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const out: { entry: T; rank: number; ruleTier: OfficialTier }[] = [];
+  let i = 0;
+  for (const tier of OFFICIAL_TIER_ORDER) {
+    const count = entries.filter((e) => e.tier === tier).length;
+    for (let k = 0; k < count; k++, i++) {
+      if (sorted[i].tier !== tier) out.push({ entry: sorted[i], rank: i, ruleTier: tier });
+    }
+  }
+  return out;
 }
 
 /**
@@ -121,9 +149,16 @@ export function siteTierRuleText(locale: string): string {
  * 公式の Tier の付け方（当サイトの推定）。statsDate と count は検査33がその日の統計で確かめている日付と体数。
  * 掲載文では「推定」と書く。公式の説明は見つけていない（冒頭のコメント）
  */
-export function officialTierRuleText(locale: string, statsDate: string, count: number): string {
+export function officialTierRuleText(locale: string, statsDate: string, count: number, matched: number = count): string {
+  const rest = count - matched;
   if (locale === 'ja') {
-    return `公式「HoK Camp」のTierは、勝率の順ではありません。全ヒーローを「出現率＋BAN率×0.5」の値が大きい順に並べる。上から約1割がS、次の2割がA、次の3割がB、残りがC。${statsDate}取得の統計では、この切り方で全${count}体が公式のTierと一致しました。公式の説明は当サイトでは見つけておらず、この並べ方は推定です。順位はレーンごとではなく全体で付くので、レーンによってSの数は違う。`;
+    const result = rest === 0
+      ? `${statsDate}取得の統計では、この切り方で全${count}体が公式のTierと一致しました。`
+      : `${statsDate}取得の統計では、この切り方で${count}体中${matched}体が公式のTierと一致しました。残る${rest}体は段の境目にいて、この値が隣のヒーローとほぼ同じです（差は${OFFICIAL_NEAR_TIE}ポイント以下）。`;
+    return `公式「HoK Camp」のTierは、勝率の順ではありません。全ヒーローを「出現率＋BAN率×0.5」の値が大きい順に並べる。上から約1割がS、次の2割がA、次の3割がB、残りがC。${result}公式の説明は当サイトでは見つけておらず、この並べ方は推定です。順位はレーンごとではなく全体で付くので、レーンによってSの数は違う。`;
   }
-  return `The official HoK Camp tiers are not ordered by win rate. Ranking every hero by pick rate + 0.5 × ban rate and cutting the list at roughly the top tenth (S), the next fifth (A) and the next three tenths (B), with the rest in C, reproduces the official tier of all ${count} heroes in the stats taken on ${statsDate}. This site has not found an official explanation, so this rule is an inference. Heroes are ranked all together rather than lane by lane, so the number of S-tier heroes differs by lane.`;
+  const result = rest === 0
+    ? `reproduces the official tier of all ${count} heroes in the stats taken on ${statsDate}.`
+    : `reproduces the official tier of ${matched} of ${count} heroes in the stats taken on ${statsDate}. The other ${rest} sit at a tier boundary, where this value is almost the same as the neighboring hero's (a gap of ${OFFICIAL_NEAR_TIE} points or less).`;
+  return `The official HoK Camp tiers are not ordered by win rate. Ranking every hero by pick rate + 0.5 × ban rate and cutting the list at roughly the top tenth (S), the next fifth (A) and the next three tenths (B), with the rest in C, ${result} This site has not found an official explanation, so this rule is an inference. Heroes are ranked all together rather than lane by lane, so the number of S-tier heroes differs by lane.`;
 }

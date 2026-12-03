@@ -21,7 +21,7 @@ import { getTierBadgeStyle } from '@/lib/tierBadge';
 import { LaneIcon } from '@/components/icons/GameIcons';
 import { SELECTED } from '@/components/common/tones';
 // siteTier.ts は JSON を読まないので、値を import しても統計はバンドルに載らない
-import { OFFICIAL_TIER_ORDER, SITE_TIER_ORDER, officialTierRuleText, siteTierRuleText, type SiteTier } from '@/lib/siteTier';
+import { OFFICIAL_TIER_ORDER, SITE_TIER_ORDER, officialTierMismatches, officialTierRuleText, siteTierRuleText, type SiteTier } from '@/lib/siteTier';
 import { readQuery, replaceQuery, pickEnum } from '@/lib/urlState';
 
 /**
@@ -978,7 +978,12 @@ export function TierListClient({ stats, patchChanges, lockedLane, heading, lead,
             <h2 className="section-title mb-3">{ja ? 'Tierの付け方' : 'How the tiers are set'}</h2>
             <div className="space-y-3">
               <p className="text-sm font-medium text-slate-700 leading-relaxed">
-                {officialTierRuleText(locale, dataFreshness.campStats.updatedAt, stats.length)}
+                {officialTierRuleText(
+                  locale,
+                  dataFreshness.campStats.updatedAt,
+                  stats.length,
+                  stats.length - officialTierMismatches(stats.map((h) => ({ id: String(h.id), pick: h.pickRate, ban: h.banRate, tier: h.tier }))).length,
+                )}
               </p>
               <p className="text-sm font-medium text-slate-700 leading-relaxed">
                 {siteTierRuleText(locale)}

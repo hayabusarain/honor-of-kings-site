@@ -1535,7 +1535,7 @@ const KNOWN_MISSING_IMAGES = new Set([
  */
 {
   const C = '公式Tierの基準';
-  const { OFFICIAL_BAN_WEIGHT, OFFICIAL_SHARES, OFFICIAL_TIER_ORDER } = await import(pathToFileURL(path.join(root, 'src/lib/siteTier.ts')).href);
+  const { OFFICIAL_BAN_WEIGHT, OFFICIAL_SHARES, OFFICIAL_TIER_ORDER, OFFICIAL_NEAR_TIE, officialTierMismatches } = await import(pathToFileURL(path.join(root, 'src/lib/siteTier.ts')).href);
   const stats = readJson('src/data/hero_stats_camp.json');
   const rows = Object.entries(stats).map(([id, s]) => ({ id, ...s }));
   const n = rows.length;
@@ -1553,26 +1553,29 @@ const KNOWN_MISSING_IMAGES = new Set([
       report(C, `公式の Tier ${tier} が ${counts[tier]} 体。累積の割合で切った数（${expect} 体）と合わない。説明文の割合を見直す`);
     }
   }
-  // 並べ方。実際の体数で上から切ったとき、全員の Tier が一致するか
-  const sorted = [...rows].sort((a, b) => (b.pick_rate + OFFICIAL_BAN_WEIGHT * b.ban_rate) - (a.pick_rate + OFFICIAL_BAN_WEIGHT * a.ban_rate));
-  const miss = [];
-  let i = 0;
-  for (const tier of OFFICIAL_TIER_ORDER) {
-    for (let k = 0; k < counts[tier]; k++, i++) {
-      if (sorted[i].tier !== tier) miss.push(`${sorted[i].jpName}（公式 ${sorted[i].tier}、規則では ${tier}）`);
-    }
-  }
-  // 段の境目で値が同じ2体がいると、並び順（JSON の順）で結果が変わる。落とさずに知らせる
+  // 並べ方。実際の体数で上から切ったとき、全員の Tier が一致するか（Tier表の説明文と同じ関数で数える）
+  // 11/27 版で、段の境目の隣どうしが入れ替わる2組（値の差 0.005 と 0）が出た。丸める前の公式の値でも同じで、
+  // 重みを変えても説明できない（siteTier.ts の冒頭）。説明文は一致した体数を出すので、ここでは
+  // 「合わない体はどれも段の境目の隣どうしで、値の差が OFFICIAL_NEAR_TIE 以下」であることを確かめる。そうでなければ落とす
+  const score = (r) => r.pick + OFFICIAL_BAN_WEIGHT * r.ban;
+  const entries = rows.map((r) => ({ id: r.id, name: r.jpName, pick: r.pick_rate, ban: r.ban_rate, tier: r.tier }));
+  const miss = officialTierMismatches(entries);
+  const sorted = [...entries].sort((a, b) => score(b) - score(a) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const edges = [];
   let edge = 0;
   for (const tier of OFFICIAL_TIER_ORDER.slice(0, -1)) {
     edge += counts[tier];
-    const score = (r) => r.pick_rate + OFFICIAL_BAN_WEIGHT * r.ban_rate;
-    if (sorted[edge] && Math.abs(score(sorted[edge - 1]) - score(sorted[edge])) < 1e-9) {
-      warn(C, `${tier} の境目で ${sorted[edge - 1].jpName} と ${sorted[edge].jpName} の値が同じ。この2体はどちらの段か判定できない`);
-    }
+    edges.push(edge);
   }
-  if (miss.length > 0) {
-    report(C, `「出現率 + BAN率 × ${OFFICIAL_BAN_WEIGHT}」の順位で、${miss.length} 体の Tier が公式と合わない: ${miss.slice(0, 5).join(' / ')}。src/lib/siteTier.ts の説明文と FAQ を直す`);
+  // 合わない体の位置が境目のすぐ上か下（edge-1 か edge）で、その境目の2体の値の差が小さいか
+  const nearTie = (m) => edges.some((e) => (m.rank === e - 1 || m.rank === e)
+    && sorted[e] && Math.abs(score(sorted[e - 1]) - score(sorted[e])) <= OFFICIAL_NEAR_TIE + 1e-9);
+  const far = miss.filter((m) => !nearTie(m));
+  const label = (m) => `${m.entry.name}（公式 ${m.entry.tier}、規則では ${m.ruleTier}）`;
+  if (far.length > 0) {
+    report(C, `「出現率 + BAN率 × ${OFFICIAL_BAN_WEIGHT}」の順位で、${far.length} 体の Tier が公式と合わず、段の境目のほぼ同じ値の入れ替わりでもない: ${far.slice(0, 5).map(label).join(' / ')}。src/lib/siteTier.ts の説明文と FAQ を直す`);
+  } else if (miss.length > 0) {
+    warn(C, `${n} 体中 ${n - miss.length} 体が一致。合わない ${miss.length} 体はどれも段の境目の隣どうしで、値の差が ${OFFICIAL_NEAR_TIE} 以下: ${miss.map(label).join(' / ')}（Tier表の説明文はこの体数を出す）`);
   } else {
     console.log(`  公式Tierの基準: ${n} 体すべてが「出現率 + BAN率 × ${OFFICIAL_BAN_WEIGHT}」の順位で再現できる（S${counts.S}・A${counts.A}・B${counts.B}・C${counts.C}）`);
   }
