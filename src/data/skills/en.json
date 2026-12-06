@@ -1224,7 +1224,7 @@
       "synergy": [
         {
           "hero_name": "Wukong",
-          "reason": "Wukong's enhanced Basic Attack is hard to land, but Daji's stun holds the target still for it.",
+          "reason": "With Daji's stun holding the target in place, Wukong can chain Furious Advance into his enhanced Basic Attack and Golden Cudgel.",
           "hero_id": "167"
         },
         {
@@ -2267,7 +2267,7 @@
       "tags": [
         "Damage"
       ],
-      "description": "After using 4 Basic Attacks or a skill, Luban No.7's next Basic Attack is enhanced to a scattershot that deals damage 3 times in a straight line ahead. Each shot deals physical damage equal to 65 (+4% of the target's max Health, increases by 1% for every 100 extra physical attack), or 207 (120 + 50% physical attack) physical damage to non-hero enemy units.",
+      "description": "After using 4 Basic Attacks or a skill, Luban No.7's next Basic Attack is enhanced to a scattershot that deals damage 3 times in a straight line ahead. Each shot deals physical damage equal to 70 (+4.5% of the target's max Health, increases by 1% for every 100 extra physical attack), or 207 (120 + 50% physical attack) physical damage to non-hero enemy units.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -2277,8 +2277,8 @@
           {
             "label": "Hero Damage",
             "values": [
-              "65",
-              "130"
+              "70",
+              "140"
             ]
           },
           {
@@ -2349,7 +2349,7 @@
         "Crowd Control",
         "Damage"
       ],
-      "description": "Luban No.7 launches a rocket in the target direction. The rocket knocks back enemies directly in front of him and explodes upon hitting the first enemy hero. The explosion deals 450 (450 + 100% extra physical attack) physical damage and magical damage equal to 5% of the target's lost Health to enemies within range.",
+      "description": "Luban No.7 launches a rocket in the target direction. The rocket knocks back enemies directly in front of him and explodes upon hitting the first enemy hero. The explosion deals 450 (450 + 125% extra physical attack) physical damage and magical damage equal to 5% of the target's lost Health to enemies within range.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -5096,7 +5096,7 @@
         "Damage",
         "Recovery"
       ],
-      "description": "Mi Yue summons shadow servants when using skills, which automatically attack nearby enemies. Each strike deals 50 (50 + 7% magical attack) magical damage while restoring 20 (20 + 0.5% extra Health) Health to her. Strikes deal an extra 80 (80 + 14% magical attack) magical damage to minions and deal half damage against monsters.\nShe gains 30 Shadow Power when summoning shadow servants, which grants up to 30 Movement Speed and a 10% bonus to all healing.\nShe can have up to 6 shadow servants around her at a time. When Shadow Power reaches zero, the servants will disappear.",
+      "description": "Raveness summons shadow servants when using skills, which automatically attack nearby enemies. Each strike deals 40 (40 + 8% magical attack) magical damage and restores 20 (20 + 0.5% extra Health) Health to her. Strikes deal an extra 40 (40 + 8% magical attack) magical damage to non-hero units. Up to 6 shadow servants can be active at once.\nShe gains 30 Shadow Power when summoning shadow servants, which grants up to 30 Movement Speed and 10% extra recovery (effects scale with Shadow Power).\nShadow Power diminishes over time. When Shadow Power reaches zero, the servants will disappear one by one.",
       "name": "Eternal Youth",
       "cooldown_text": "",
       "table": {
@@ -5108,15 +5108,15 @@
           {
             "label": "Base Damage",
             "values": [
-              "50",
-              "78"
+              "40",
+              "80"
             ]
           },
           {
             "label": "Extra Damage",
             "values": [
-              "80",
-              "164"
+              "40",
+              "80"
             ]
           },
           {
@@ -5136,7 +5136,7 @@
         "Movement",
         "Damage"
       ],
-      "description": "Mi Yue unleashes shadow energy, dealing 200 (200 + 24% magical attack) magical damage to enemies in its path.\nUpon using this skill again, she manifests herself at the shadow energy's location and deals 200 (200 + 24% magical attack) magical damage to nearby enemies.\nShe summons a shadow servant if she hits an enemy at the new location.",
+      "description": "Raveness unleashes shadow energy, dealing 200 (200 + 35% magical attack) magical damage to enemies in its path.\nStrike 2: Raveness manifests herself at the shadow energy's location, dealing 200 (200 + 35% magical attack) magical damage to nearby enemies. She summons a shadow servant if this strike hits an enemy.",
       "name": "Dark Transfer",
       "cooldown_text": "CD: 10s",
       "table": {
@@ -5150,6 +5150,17 @@
         ],
         "rows": [
           {
+            "label": "Base Damage",
+            "values": [
+              "200",
+              "240",
+              "280",
+              "320",
+              "360",
+              "400"
+            ]
+          },
+          {
             "label": "Cooldown",
             "values": [
               "10",
@@ -5159,32 +5170,21 @@
               "8.4",
               "8"
             ]
-          },
-          {
-            "label": "Base Damage",
-            "values": [
-              "200",
-              "220",
-              "240",
-              "260",
-              "280",
-              "300"
-            ]
           }
         ]
       }
     },
     "skill2": {
       "skill_name": "Ravenous Tether",
-      "cd": "9s",
+      "cd": "6.5s",
       "tags": [
         "Steal Stats",
         "Slow",
         "Recovery"
       ],
-      "description": "Mi Yue sends out a tether forward, linking to the first enemy hit for up to 4s. Every 0.5s, she slows the linked target by 1.25%-2.5% (increases with skill level), steals 10 physical attack and 30 magical attack, deals 30 (30 + 7% magical attack) magical damage, and recovers 10 (10 + 0.25% extra Health) Health.\nThe tether will break if the distance between her and her target exceeds 1,000 units. If the tether remains intact for the full 4s, she will summon a shadow servant.\nPassive: Her Basic Attack is enhanced, dealing 200 (40 + 100% physical attack + 20% magical attack) magical damage, slowing enemies by 10%, and granting 10 Shadow Power.",
+      "description": "Raveness sends out a tether forward that links with the first enemy hit, stealing 10 physical attack and 30 magical attack. The tether will also link with 2-4 other enemies (increases at skill levels 3 and 5) nearby, restoring 35 (35 + 0.5% extra Health) Health to her for each linked enemy (50% for non-hero units), and dealing 35 (35 + 7% magical attack) magical damage once every 0.5s to each enemy for 4s. She also slows them by 15%. The slow effect builds over time, maxing out at 4s.\nRaveness's Basic Attacks deal 185 (25 + 100% physical attack) + 15% magical attack magical damage and grant 10 Shadow Power on hit.\nThe tether is severed when the distance between Raveness and a linked enemy exceeds 1,000 units.",
       "name": "Ravenous Tether",
-      "cooldown_text": "CD: 9s",
+      "cooldown_text": "CD: 6.5s",
       "table": {
         "headers": [
           "Lvl 1",
@@ -5198,23 +5198,23 @@
           {
             "label": "Base Damage",
             "values": [
-              "30",
+              "35",
               "42",
-              "54",
-              "66",
-              "78",
-              "90"
+              "49",
+              "56",
+              "63",
+              "70"
             ]
           },
           {
             "label": "Basic Attack Boost",
             "values": [
+              "25",
+              "30",
+              "35",
               "40",
-              "48",
-              "56",
-              "64",
-              "72",
-              "80"
+              "45",
+              "50"
             ]
           },
           {
@@ -5240,14 +5240,14 @@
             ]
           },
           {
-            "label": "Cooldown",
+            "label": "Health Recovery",
             "values": [
-              "9",
-              "8.6",
-              "8.2",
-              "7.8",
-              "7.4",
-              "7"
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
             ]
           }
         ]
@@ -5255,15 +5255,15 @@
     },
     "skill3": {
       "skill_name": "Umbral Moon",
-      "cd": "24s",
+      "cd": "25s",
       "tags": [
         "Immunity",
         "Damage",
         "Speed Up"
       ],
-      "description": "Mi Yue disappears into the shadows for 2s, removing all debuffs and gaining 30% Movement Speed and immunity to all effects.\nUpon disappearing and returning, she deals 380 (380 + 70% magical attack) magical damage to nearby enemies.\nIf she lands a hit upon returning, she summons a shadow servant.",
+      "description": "Raveness disappears into the shadows, purifying all debuffs and dealing 380 (380 + 76% magical attack) magical damage to nearby enemies, after which she becomes untargetable and gains 70 Movement Speed for 2s. When the skill ends, she deals the same amount of damage again and summons a shadow servant if she hits an enemy.",
       "name": "Umbral Moon",
-      "cooldown_text": "CD: 24s",
+      "cooldown_text": "CD: 25s",
       "table": {
         "headers": [
           "Lvl 1",
@@ -5272,19 +5272,27 @@
         ],
         "rows": [
           {
-            "label": "Cooldown",
-            "values": [
-              "24",
-              "22",
-              "20"
-            ]
-          },
-          {
             "label": "Base Damage",
             "values": [
               "380",
               "570",
               "760"
+            ]
+          },
+          {
+            "label": "Cooldown",
+            "values": [
+              "25",
+              "22.5",
+              "20"
+            ]
+          },
+          {
+            "label": "MSPD Increase",
+            "values": [
+              "70",
+              "105",
+              "140"
             ]
           }
         ]
@@ -5292,25 +5300,25 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "Once Ravenous Tether is available, Mi Yue can start trading in the clash lane. Keep trading from the start to build up her servants. Don't chase a retreating opponent; recast Dark Transfer to return safely to the wave.",
-      "midGame": "Her main role becomes holding one-on-ones in a side lane. Push the clash lane wave and meet the fighter who comes to stop her with a war of attrition started by Ravenous Tether. Even if the enemy jungler joins for a two-on-one, Umbral Moon makes her immune to effects for a moment, so she can wait out their burst and then turn around. Making a habit of using it after seeing an enemy assassin dive cuts down on deaths. Rather than forcing herself into Tyrant fights, taking a tower on the other side of the map is more her style.",
-      "teamfight": "Don't walk in from the front; her first move is linking Ravenous Tether to the enemy's main fighter or marksman from the side. An enemy whose attack is being drained cannot deal their usual damage. When the enemy turns toward her, back off with Dark Transfer's two-step movement, and make chasers whiff with Umbral Moon. While she has plenty of servants, she heals just by walking around, so dragging the fight out is itself a way to win.",
+      "earlyGame": "Once Ravenous Tether is available, Mi Yue can start trading in the clash lane. Keep trading from the start to build up her servants. Don't chase a retreating opponent; use Dark Transfer's second strike to get safely back to the wave.",
+      "midGame": "Her main role becomes holding one-on-ones in a side lane. Push the clash lane wave and meet the fighter who comes to stop her with a war of attrition started by Ravenous Tether. Even if the enemy jungler joins for a two-on-one, Umbral Moon strips the debuffs on her and leaves her untargetable for a short while, so she can slip out of their focus and then turn around. Making a habit of using it after seeing an enemy assassin dive cuts down on deaths. Rather than forcing herself into Tyrant fights, taking a tower on the other side of the map is more her style.",
+      "teamfight": "Don't walk in from the front; her first move is linking Ravenous Tether to the enemy's main fighter or marksman from the side. The tether steals a little of their attack and slows them, so they cannot fight at full strength. When the enemy turns toward her, back off with Dark Transfer's second strike, and against anyone who chases, use Umbral Moon to open distance while they cannot target her. While she has plenty of servants, she heals just by walking around, so dragging the fight out is itself a way to win.",
       "combos": [
         {
           "title": "Stay Tethered and Win the Trade",
-          "sequence": "Skill 2 (Ravenous Tether: link and steal attack) → Basic Attack (enhanced) → Skill 1 (Dark Transfer) → Skill 1 (recast to manifest)",
-          "description": "While tethered, she drains attack from the target and damages and heals at the same time. Holding the tether to the end adds a shadow servant. It breaks with distance, so if the target backs off, recast Dark Transfer to close the gap again."
+          "sequence": "Skill 2 (Ravenous Tether: link and steal attack) → Basic Attack (enhanced) → Skill 1 (Dark Transfer) → Skill 1 (Strike 2: move to the shadow energy)",
+          "description": "The tether steals attack from the target as it links, then keeps damaging it while it holds. It also chains to other enemies nearby, and she heals for each one it links. It breaks with distance, so if the target backs off, use Dark Transfer's second strike to close the gap again."
         },
         {
-          "title": "Time the Immunity After Their Move",
-          "sequence": "Skill 3 (Umbral Moon: vanish and remove debuffs) → Skill 1 (Dark Transfer) → Skill 1 (recast to move)",
-          "description": "While she is in the shadows she is immune to all effects and her debuffs are removed, so don't use it first; time it after seeing the enemy's big ability. Nearby enemies take damage both when she vanishes and when she returns, and a hit on return adds a shadow servant. Afterward, use Dark Transfer's second step to reach safety."
+          "title": "Time the Untargetable Window After Their Move",
+          "sequence": "Skill 3 (Umbral Moon: vanish and remove debuffs) → Skill 1 (Dark Transfer) → Skill 1 (Strike 2: move to the shadow energy)",
+          "description": "Vanishing removes her debuffs, and for a short while afterward she cannot be targeted. Don't use it first; wait until the enemy commits a big ability that needs a target. Nearby enemies take damage both when she vanishes and when the skill ends, and a hit as it ends adds a shadow servant. Afterward, use Dark Transfer's second strike to reach safety."
         }
       ]
     },
     "strengths": [
       "Ravenous Tether steals the linked enemy's attack, and with her servants' healing she outlasts duels",
-      "Umbral Moon makes her immune to all effects for a moment and removes her debuffs",
+      "Umbral Moon removes her debuffs and leaves her untargetable for a short while",
       "Each skill adds servants, so the longer a fight lasts, the more her damage and healing grow"
     ],
     "weaknesses": [
@@ -5319,7 +5327,7 @@
       "She suits small fights and has less impact in head-on teamfights"
     ],
     "playstyle": {
-      "style": "Mi Yue summons shadow servants every time she uses a skill, wearing enemies down with their automatic attacks and her tether. Ravenous Tether steals attack from the linked enemy while she keeps healing. Her ultimate, Umbral Moon, makes her vanish into the shadows and become immune to all effects for a moment, letting her dodge an enemy's key ability and reset.",
+      "style": "Mi Yue summons shadow servants every time she uses a skill, wearing enemies down with their automatic attacks and her tether. Ravenous Tether steals attack from the linked enemy while she keeps healing. Her ultimate, Umbral Moon, clears her debuffs as she vanishes into the shadows, and for a moment she cannot be targeted, letting her slip an enemy's targeted key ability and reset.",
       "suited": "She suits players who want to pressure with both her servants and herself and win long brawls. She has no way to stop enemies, so vanishing with Umbral Moon at the dangerous moment is the core of her staying power. She does better holding one-on-ones in a side lane than in head-on teamfights."
     }
   },
@@ -7561,7 +7569,7 @@
       "counters": [
         {
           "hero_name": "Mi Yue",
-          "reason": "Mi Yue's Ravenous Tether keeps draining Dian Wei's physical attack until he can no longer win a trade.",
+          "reason": "Mi Yue's Ravenous Tether keeps damaging and slowing Dian Wei while he stays within its reach, and heals her for each target it links, so he wears out first in a brawl.",
           "hero_id": "121"
         },
         {
@@ -8231,7 +8239,7 @@
         "Unlock",
         "Enhance"
       ],
-      "description": "Whenever Li Bai hits a non-structure enemy unit with his Basic Attack, he gains 1 Sword Energy, for up to 4 stacks. Stacks last for 3s and their duration is reset for each enemy hit. At 4 stacks, he enters Way of the Sword, an enhanced state where he gains an extra 30 physical attack and unlocks his Ultimate.",
+      "description": "Whenever Lyricist hits a non-structure enemy unit with his Basic Attack, he gains 1 Sword Energy, for up to 4 stacks. Stacks last for 3s and their duration is reset for each enemy hit. At 4 stacks, he enters Way of the Sword, an enhanced state where he gains an extra 30 physical attack and unlocks his Ultimate.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -8259,7 +8267,7 @@
         "Damage",
         "Crowd Control"
       ],
-      "description": "Li Bai can dash twice in the target direction with Drunken Sword Style, dealing 350 (350 + 110% extra physical attack) physical damage to enemies in his path and stunning them for 0.5s while gaining 1 Sword Energy. He returns to his original location after using the skill a third time.\nThe interval between skill uses cannot exceed 5s.",
+      "description": "Lyricist can dash twice in the target direction with Drunken Sword Style, dealing 350 (350 + 110% extra physical attack) physical damage to enemies in his path and stunning them for 0.5s while gaining 1 Sword Energy. He returns to his original location after using the skill a third time.\nThe interval between skill uses cannot exceed 5s.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -8306,7 +8314,7 @@
         "Damage",
         "Enfeeble"
       ],
-      "description": "Li Bai conjures a Green Lotus Sword Formation around himself, dealing 185 (185 + 60% extra physical attack) physical damage to nearby enemies.\nThe sword formation deals 300 (300 + 100% extra physical attack) physical damage to enemies touching its edge, while inflicting extreme slow for 1s and reducing their defense by 150 for 3s.\nWhile creating the formation, Li Bai removes all debuffs from himself and becomes untargetable.\nWhen he is inside the sword formation, he has a 10% chance to dodge Basic Attacks from enemies inside the formation (doubled for Basic Attacks dealt from outside the formation).",
+      "description": "Lyricist conjures a Green Lotus Sword Formation around himself, dealing 185 (185 + 60% extra physical attack) physical damage to nearby enemies.\nThe sword formation deals 300 (300 + 100% extra physical attack) physical damage to enemies touching its edge, while inflicting extreme slow for 1s and reducing their physical defense by 150 for 3s.\nWhile creating the formation, Lyricist removes all debuffs from himself and becomes untargetable.\nWhen he is inside the sword formation, he has a 10% chance to dodge Basic Attacks from enemies inside the formation (doubled for Basic Attacks dealt from outside the formation).",
       "table": {
         "headers": [
           "Lvl 1",
@@ -8362,7 +8370,7 @@
             ]
           },
           {
-            "label": "Evasion Rate",
+            "label": "Dodge Chance",
             "values": [
               "10%",
               "12%",
@@ -8385,7 +8393,7 @@
         "Damage",
         "Immunity"
       ],
-      "description": "Li Bai transforms into sword energy and slashes 5 times at the target area, each slash dealing 240 (240 + 60% extra physical attack) physical damage. When hitting multiple enemy heroes, the damage is reduced by 15% for each subsequent hero hit, for a max reduction of 30%.\nHe removes all debuffs from himself and becomes untargetable for the duration of this skill.",
+      "description": "Lyricist transforms into sword energy and slashes 5 times at the target area, each slash dealing 240 (240 + 60% extra physical attack) physical damage. When hitting multiple enemy heroes, the damage is reduced by 15% for each subsequent hero hit, for a max reduction of 30%.\nHe removes all debuffs from himself and becomes untargetable for the duration of this skill.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -12624,7 +12632,7 @@
         "Damage Reduction",
         "Crowd Control"
       ],
-      "description": "Han Xin executes a 4-strike flurry with his spear in a cone-shaped area in the target direction, each strike dealing 250 (250 + 65% extra physical attack) physical damage to enemies within range, with the final strike launching enemies within range for 0.5s.\nWhile using his Ultimate, he gains crowd control immunity and 30% damage reduction.",
+      "description": "Han Xin executes a 4-strike flurry with his spear in a cone-shaped area in the target direction, each strike dealing 270 (270 + 85% extra physical attack) physical damage to enemies within range, with the final strike launching enemies within range for 0.5s.\nWhile using his Ultimate, he gains crowd control immunity and 30% damage reduction.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -12643,9 +12651,9 @@
           {
             "label": "Base Damage",
             "values": [
-              "250",
-              "375",
-              "500"
+              "270",
+              "405",
+              "540"
             ]
           }
         ]
@@ -13975,7 +13983,7 @@
         "Enhance",
         "Damage"
       ],
-      "description": "Erin's Basic Attacks deal 166 (100% physical attack + 20% magical attack) physical damage and grant Energy. When Energy is at max, Erin speeds up, gains 1 stack of Laurel, and enhances her next Basic Attack.\nSpeed Up: Erin spends Energy to fly, increasing 30 Movement Speed per 100 magical attack, up to a maximum increase of 450 Movement Speed.\nEnhanced Basic Attack: Erin's enhanced Basic Attack deals 269 (70 + 120% physical attack + 30% magical attack) physical damage to enemies in its path.\nHer Pierce and Lifesteal stats are linked. Physical Pierce/Lifesteal and Magical Pierce/Lifesteal each use the higher of the two stats.",
+      "description": "Laurel Princess's Basic Attacks deal 166 (100% physical attack + 20% magical attack) physical damage and grant Energy. At max Energy, she gains Movement Speed and 1 stack of Laurel, and her next Basic Attack is enhanced. The enhanced Basic Attack deals 209 (70 + 124% physical attack + 30% magical attack) physical damage to targets in its path.\nFor every 100 magical attack, Laurel Princess gains an extra 25 Movement Speed, up to a maximum of 675.\nHer Pierce and Lifesteal stats are linked. Physical Pierce/Lifesteal and Magical Pierce/Lifesteal each use the higher of the two stats.",
       "name": "Elf Dance",
       "cooldown_text": "",
       "table": {
@@ -13990,6 +13998,13 @@
               "70",
               "140"
             ]
+          },
+          {
+            "label": "MSPD Increase",
+            "values": [
+              "25",
+              "50"
+            ]
           }
         ]
       }
@@ -14001,7 +14016,7 @@
         "Slow",
         "Damage"
       ],
-      "description": "Erin shoots a laurel leaf, dealing 510 (510 + 115% extra physical attack + 100% magical attack) magical damage to enemies hit and gaining a stack of Laurel. Upon hitting an enemy hero or flying to its maximum range, the leaf starts flying in a circle, and enemies that come into contact with the circle take 170 (170 + 38% extra physical attack + 33% magical attack) magical damage and are slowed by 15% for 1s.\nThe skill's cooldown is reduced by 0.1s for every 100 Magical Attack, for a reduction of up to 1.5s.",
+      "description": "Laurel Princess shoots a laurel leaf, dealing 510 (510 + 115% extra physical attack + 100% magical attack) magical damage and placing a stack of Laurel on hit enemies. Upon hitting an enemy hero or flying to its maximum range, the leaf starts flying in a circle. Enemies that come into contact with the circle take 1/3 of the skill's base damage and are slowed by 30% for 1s.\nThe skill's cooldown is reduced by 0.1s for every 100 Magical Attack, for a reduction of up to 1.5s.",
       "name": "Dance - Leaf Greeting",
       "cooldown_text": "CD: 7.5s",
       "table": {
@@ -14015,17 +14030,6 @@
         ],
         "rows": [
           {
-            "label": "Cooldown",
-            "values": [
-              "7.5",
-              "7.2",
-              "6.9",
-              "6.6",
-              "6.3",
-              "6"
-            ]
-          },
-          {
             "label": "Base Damage",
             "values": [
               "510",
@@ -14037,14 +14041,14 @@
             ]
           },
           {
-            "label": "Contact Damage",
+            "label": "Cooldown",
             "values": [
-              "170",
-              "204",
-              "238",
-              "272",
-              "306",
-              "340"
+              "7.5",
+              "7.2",
+              "6.9",
+              "6.6",
+              "6.3",
+              "6"
             ]
           },
           {
@@ -14068,7 +14072,7 @@
         "Enhance",
         "Immunity"
       ],
-      "description": "Blessed by the Luminescent Forest, Erin immediately recovers full Energy, gains her Passive effect (including Speed Up, 1 Laurel stack, and an enhanced Basic Attack) and obtains another stack of Laurel.\nErin also becomes immune to slow and gains 20% Attack Speed for 3s.",
+      "description": "Blessed by the Luminescent Forest, Laurel Princess immediately gains full Energy, her passive's effect, and extra Laurel.\nShe also gains 20% Attack Speed and immunity to slow for 3s.",
       "name": "Twirl - Forest Whisper",
       "cooldown_text": "CD: 10s",
       "table": {
@@ -14082,17 +14086,6 @@
         ],
         "rows": [
           {
-            "label": "Cooldown",
-            "values": [
-              "10",
-              "9.6",
-              "9.2",
-              "8.8",
-              "8.4",
-              "8"
-            ]
-          },
-          {
             "label": "ASPD Increase",
             "values": [
               "20%",
@@ -14101,6 +14094,17 @@
               "32%",
               "36%",
               "40%"
+            ]
+          },
+          {
+            "label": "Cooldown",
+            "values": [
+              "10",
+              "9.6",
+              "9.2",
+              "8.8",
+              "8.4",
+              "8"
             ]
           }
         ]
@@ -14114,7 +14118,7 @@
         "Speed Up",
         "Cooldown"
       ],
-      "description": "At max Energy, Erin gains a stack of Laurel. When the skill is activated, she gains 10% Movement Speed and continuously consumes Laurel stacks to shoot leaves. Each leaf shot deals 130 (72 + 35% physical attack + 25% magical attack) magical damage to the enemy within range with the lowest Health. Each shot also reduces the cooldown of Twirl - Forest Whisper by 0.2s.\nWaltz - Laurel Bloom is only unlocked at 6 Laurels. Laurel can be stacked up to 12 times.\nEvery 3 leaves counts as 1 Basic Attack.",
+      "description": "Laurel Princess gains 10% Movement Speed, then continuously consumes Laurel stacks to shoot leaves, dealing 139 (76 + 38.5% physical attack + 28% magical attack) magical damage to the enemy within range with the lowest Health, and reducing Skill 2's cooldown by 0.2s.\nThis skill only unlocks at 6 Laurel stacks. Laurel can be stacked up to 12 times.\nEvery 3 leaves count as 1 Basic Attack. Leaf attack speed scales with Laurel Princess's Attack Speed.",
       "name": "Waltz - Laurel Bloom",
       "cooldown_text": "CD: 20s",
       "table": {
@@ -14125,19 +14129,11 @@
         ],
         "rows": [
           {
-            "label": "Cooldown",
-            "values": [
-              "20",
-              "17.5",
-              "15"
-            ]
-          },
-          {
             "label": "Base Damage",
             "values": [
-              "72",
-              "108",
-              "144"
+              "76",
+              "114",
+              "152"
             ]
           },
           {
@@ -14146,6 +14142,14 @@
               "12",
               "15",
               "18"
+            ]
+          },
+          {
+            "label": "Cooldown",
+            "values": [
+              "20",
+              "17.5",
+              "15"
             ]
           },
           {
@@ -14161,19 +14165,19 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "In lane, Erin fights by deciding what each bar of Energy is for. Her enhanced Basic Attack also hits enemies in its path, so firing from a spot where the minion wave and the opponent line up clears and pokes in a single shot. Flying spends Energy, so every bit used for movement delays the next enhanced attack and Laurel stack. When you want to trade, stay grounded and keep attacking, and when Dance - Leaf Greeting hits a hero, add the slow from the ring it spreads.",
-      "midGame": "She moves faster while Waltz - Laurel Bloom runs, and the leaves it spends her stacks on pick out the lowest-Health enemy in range by themselves. Each leaf shortens Twirl - Forest Whisper's cooldown, so after the ultimate she can rebuild Energy and stacks quickly. Magical attack makes her flight faster and cuts the cooldown of Dance - Leaf Greeting. Her physical and magical Pierce each use the higher value, so if the magical pierce from Boots of the Arcane or Void Staff is larger, her physical damage uses it as well. If someone chases her, holding Twirl - Forest Whisper means she can back off without worrying about slows.",
-      "teamfight": "Erin keeps attacking from behind her front line and opens Waltz - Laurel Bloom once the stacks are there. The leaves choose the lowest-Health enemy in range on their own, so she can focus on keeping her distance. When someone dives her, refill Energy with Twirl - Forest Whisper and fly back toward her team while slows cannot stop her. Hit the chaser with Dance - Leaf Greeting so the ring slows them down. Twirl only blocks slows, so while an enemy with a stun is nearby, stand a step further back.",
+      "earlyGame": "In lane, Erin builds Energy with her Basic Attacks and fires an enhanced Basic Attack each time it fills. Her enhanced Basic Attack also hits enemies in its path, so firing from a spot where the minion wave and the opponent line up clears and pokes in a single shot. Full Energy also gives her a burst of speed; fire the enhanced attack while it lasts, then step back out of the opponent's reach. When Dance - Leaf Greeting hits a hero, the circle it spreads adds a slow.",
+      "midGame": "She moves faster while Waltz - Laurel Bloom runs, and the leaves it spends her stacks on pick out the lowest-Health enemy in range by themselves. The higher her Attack Speed, the faster she fires those leaves. Each leaf shortens Twirl - Forest Whisper's cooldown, so after the ultimate she can rebuild Energy and stacks quickly. Magical attack adds to the Movement Speed she gains and cuts the cooldown of Dance - Leaf Greeting. Her physical and magical Pierce each use the higher value, so if the magical pierce from Boots of the Arcane or Void Staff is larger, her physical damage uses it as well. If someone chases her, holding Twirl - Forest Whisper means she can back off without worrying about slows.",
+      "teamfight": "Erin keeps attacking from behind her front line and opens Waltz - Laurel Bloom once the stacks are there. The leaves choose the lowest-Health enemy in range on their own, so she can focus on keeping her distance. When someone dives her, refill Energy with Twirl - Forest Whisper for the speed boost, and head back toward her team while slows cannot stop her. Hit the chaser with Dance - Leaf Greeting so the circle slows them down. Twirl only blocks slows, so while an enemy with a stun is nearby, stand a step further back.",
       "combos": [
         {
           "title": "Stack Laurels, Then Open the Ultimate",
-          "sequence": "Skill 1 (Dance - Leaf Greeting: hit for one Laurel) → Basic Attack (fill Energy for another Laurel) → Skill 2 (Twirl - Forest Whisper: two Laurels at once) → Skill 3 (Waltz - Laurel Bloom)",
-          "description": "This sequence starts once her Laurel stacks are close to the number needed for the ultimate. Twirl - Forest Whisper adds two Laurel stacks in one go, so it saves the most time when you are just short of unlocking the ultimate. Build stacks first with Dance - Leaf Greeting and Basic Attacks, and the ultimate is ready right after Twirl. Every leaf the ultimate fires shortens Twirl's cooldown, so the next round of stacking starts sooner."
+          "sequence": "Skill 1 (Dance - Leaf Greeting: hit and slow) → Basic Attack (fill Energy for a Laurel) → Skill 2 (Twirl - Forest Whisper: two Laurels at once) → Skill 3 (Waltz - Laurel Bloom)",
+          "description": "This sequence starts once her Laurel stacks are close to the number needed for the ultimate. Twirl - Forest Whisper adds two Laurel stacks in one go, so it saves the most time when you are just short of unlocking the ultimate. Build stacks first with Basic Attacks, and the ultimate is ready right after Twirl. Every leaf the ultimate fires shortens Twirl's cooldown, so the next round of stacking starts sooner."
         },
         {
           "title": "Dodge the Dive and Shoot Back",
-          "sequence": "Skill 2 (Twirl - Forest Whisper: full Energy and slow immunity) → fly to open the gap → Skill 1 (Dance - Leaf Greeting: slowing ring) → Enhanced Basic Attack",
-          "description": "Twirl - Forest Whisper fills Energy even from empty, so she can fly again right after running dry. Open the distance while slows cannot touch her, then catch the chaser in the ring from Dance - Leaf Greeting. Her enhanced Basic Attack also hits enemies in its path, so a chaser lined up behind someone else can be hit together."
+          "sequence": "Skill 2 (Twirl - Forest Whisper: full Energy and slow immunity) → use the speed boost to open the gap → Skill 1 (Dance - Leaf Greeting: slowing circle) → Enhanced Basic Attack",
+          "description": "Twirl - Forest Whisper fills Energy even from empty, so the Elf Dance speed boost and an enhanced Basic Attack are ready at once. Open the distance while slows cannot touch her, then catch the chaser in the circle from Dance - Leaf Greeting. Her enhanced Basic Attack also hits enemies in its path, so a chaser lined up behind someone else can be hit together."
         }
       ]
     },
@@ -14181,18 +14185,18 @@
       "Twirl - Forest Whisper refills Energy at once and makes her immune to slows",
       "Waltz - Laurel Bloom's leaves aim for the lowest-Health enemy in range on their own",
       "Her physical and magical Pierce and Lifesteal each use the higher of the two values",
-      "Magical attack makes her flight faster and Dance - Leaf Greeting come back sooner"
+      "Magical attack adds Movement Speed and brings Dance - Leaf Greeting back sooner"
     ],
     "weaknesses": [
       "Waltz - Laurel Bloom stays locked until enough Laurel stacks build up",
-      "The more Energy she spends flying, the later her enhanced Basic Attack and Laurel stacks arrive",
+      "If she goes a while without landing Basic Attacks, her Energy stalls and her Laurel stacks fall behind",
       "Spending Twirl - Forest Whisper just to move leaves her nothing to answer a dive",
       "Twirl - Forest Whisper only stops slows; stuns and other crowd control still land"
     ],
     "hero_name": "Erin",
     "playstyle": {
       "style": "Every time her Energy fills, Erin gains a Laurel stack and her next Basic Attack is enhanced. Once she has enough Laurel stacks, her ultimate, Waltz - Laurel Bloom, unlocks. Her damage holds up as long as Basic Attacks and Twirl - Forest Whisper keep feeding Laurel stacks into the ultimate.",
-      "suited": "Erin is a constant choice between shooting and flying, made by watching her Energy. Flying spends Energy, which pushes back her next enhanced Basic Attack and Laurel stack. If reading that gauge before every move feels like a chore, she will run short of Energy both for attacking and for escaping."
+      "suited": "Playing Erin means watching two gauges, Energy and Laurel stacks, and picking the moment to open her ultimate. Energy comes from landing Basic Attacks, and her Laurel stacks lag whenever it stalls, so her damage depends on whether she can keep firing from where the opponent cannot hit back. Whether to hold Twirl - Forest Whisper for escaping or spend it on stacks is another call made on the spot."
     }
   },
   "156": {
@@ -15845,7 +15849,7 @@
         },
         {
           "hero_name": "Mi Yue",
-          "reason": "Mi Yue vanishes into Umbral Moon immune to everything, so Might of Excalibur lands on nothing.",
+          "reason": "While Umbral Moon leaves Mi Yue untargetable, Arthur cannot pick her as the target of Might of Excalibur's leap.",
           "hero_id": "121"
         }
       ],
@@ -16203,24 +16207,9 @@
         "Enhance",
         "Damage"
       ],
-      "description": "After using a skill, Wukong enhances his next Basic Attack, where he charges at the target to deal 648 (475 + 100% physical attack) physical damage. This damage is always a critical hit.\nHe has a base Critical Rate of 20%, but his base Critical Damage is only 150%.",
+      "description": "After using a skill, Monkey King enhances his next Basic Attack to charge at the target and strike them, dealing 648 (475 + 100% physical attack) physical damage. This skill fully benefits from critical hit bonuses.\nTap Recall again after using it to ride a Nimbus Cloud back to the Base. Flight can be interrupted.\nHe has a base Critical Rate of 20% and a base Critical Damage of 150%.",
       "name": "The Great Sage",
-      "cooldown_text": "",
-      "table": {
-        "headers": [
-          "Lvl 1",
-          "Lvl 15"
-        ],
-        "rows": [
-          {
-            "label": "Base Damage",
-            "values": [
-              "475",
-              "615"
-            ]
-          }
-        ]
-      }
+      "cooldown_text": ""
     },
     "skill1": {
       "skill_name": "Protective Shroud",
@@ -16231,7 +16220,7 @@
         "Shield",
         "Speed Up"
       ],
-      "description": "Wukong chants a protective spell that lets him resist the next enemy skill used on him. The spell lasts up to 1.5s. If a skill is successfully resisted, he becomes invincible for 0.2s and gains a shield that negates 859 (600 + 150% physical attack + 15% extra Health) damage for 4s.\nHe gains 40% Movement Speed for 1s when using this skill.",
+      "description": "Monkey King chants a protective spell that grants him 40% Movement Speed for 1s and lets him resist the first enemy skill to hit him within the next 1.5s. If he successfully resists a skill, he becomes invincible for 0.2s and gains a shield which negates 759 (500 + 150% physical attack + 15% extra Health) damage for 4s.",
       "name": "Protective Shroud",
       "cooldown_text": "CD: 12s | Mana: 65",
       "table": {
@@ -16245,6 +16234,17 @@
         ],
         "rows": [
           {
+            "label": "Extra Shield",
+            "values": [
+              "500",
+              "600",
+              "700",
+              "800",
+              "900",
+              "1,000"
+            ]
+          },
+          {
             "label": "Cooldown",
             "values": [
               "12",
@@ -16253,17 +16253,6 @@
               "10.8",
               "10.4",
               "10"
-            ]
-          },
-          {
-            "label": "Extra Shield",
-            "values": [
-              "600",
-              "720",
-              "840",
-              "960",
-              "1,080",
-              "1,200"
             ]
           }
         ]
@@ -16275,9 +16264,10 @@
       "mana_cost": "45",
       "tags": [
         "Movement",
-        "Speed Up"
+        "Speed Up",
+        "Damage"
       ],
-      "description": "Wukong dashes in the target direction. If he dashes into an enemy, he leaps into the air and gains 90% Movement Speed that diminishes over 1s. Using a Basic Attack or skill will interrupt this leap.\nMonster Slayer: Dashing into monsters will deal 274 (240 + 20% physical attack) true damage to them. If the monster has less than 15% Health, it will take grievous damage. This does not affect Overlords or Tyrants.",
+      "description": "Monkey King dashes in the target direction. If he dashes into a target, he leaps into the air. Using a Basic Attack or skill will interrupt this leap.\nSeeing Double: If Monkey King dashes into an enemy target, he gains 90% Movement Speed that diminishes over 1s and summons a body double that deals 320 (320 + 100% extra physical attack) physical damage (25%-50% more to Overlords and Tyrants). If the target is a minion or monster with Health below 15% Health, he immediately kills it. This effect does not apply to Overlords or Tyrants.",
       "name": "Furious Advance",
       "cooldown_text": "CD: 6s | Mana: 45",
       "table": {
@@ -16291,6 +16281,17 @@
         ],
         "rows": [
           {
+            "label": "Base Damage",
+            "values": [
+              "320",
+              "384",
+              "448",
+              "512",
+              "576",
+              "640"
+            ]
+          },
+          {
             "label": "Cooldown",
             "values": [
               "6",
@@ -16302,14 +16303,14 @@
             ]
           },
           {
-            "label": "Monster Damage",
+            "label": "Increase Ratio",
             "values": [
-              "240",
-              "260",
-              "280",
-              "300",
-              "320",
-              "340"
+              "25%",
+              "30%",
+              "35%",
+              "40%",
+              "45%",
+              "50%"
             ]
           }
         ]
@@ -16317,16 +16318,15 @@
     },
     "skill3": {
       "skill_name": "Golden Cudgel",
-      "cd": "35s",
+      "cd": "40s",
       "mana_cost": "100",
       "tags": [
         "Crowd Control",
-        "Mark",
         "Damage"
       ],
-      "description": "Wukong rams his staff into the earth, dealing 250 (250 + 80% extra physical attack) physical damage to enemies within range and launching them for 1s.\nHe also places 3 marks on enemies within range. When his Basic Attacks hit a marked enemy, the target loses a mark and takes an extra 270 physical damage.",
+      "description": "Monkey King rams his staff into the earth, dealing 250 (250 + 80% extra physical attack) physical damage to enemies within range and launching them for 1s.\nHe also places 3 marks on enemies within range for 6s. When his Basic Attacks hit a marked enemy, the target loses a mark and takes an extra 240 (240 + 65% extra physical attack) physical damage.",
       "name": "Golden Cudgel",
-      "cooldown_text": "CD: 35s | Mana: 100",
+      "cooldown_text": "CD: 40s | Mana: 100",
       "table": {
         "headers": [
           "Lvl 1",
@@ -16334,14 +16334,6 @@
           "Lvl 3"
         ],
         "rows": [
-          {
-            "label": "Cooldown",
-            "values": [
-              "35",
-              "30",
-              "25"
-            ]
-          },
           {
             "label": "Base Damage",
             "values": [
@@ -16351,11 +16343,19 @@
             ]
           },
           {
+            "label": "Cooldown",
+            "values": [
+              "40",
+              "35",
+              "30"
+            ]
+          },
+          {
             "label": "Mark Damage",
             "values": [
-              "270",
-              "405",
-              "540"
+              "240",
+              "360",
+              "480"
             ]
           }
         ]
@@ -16363,14 +16363,14 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "Early on, Wukong spends most of his time clearing the jungle to build levels and items. Furious Advance deals true damage to monsters it touches, so dashing into a camp combines moving and attacking in one cast. His base Critical Damage is modest, and while his items are thin even the enhanced Basic Attacks do not reach their full weight. When he runs into the enemy jungler, whether Protective Shroud is ready decides whether to fight or back off.",
-      "midGame": "With Eternity Blade and Shadow Ripper done, the crits on his enhanced Basic Attacks get heavier. Eternity Blade raises Critical Damage the higher his Critical Rate climbs, which pairs well with attacks that always crit. Gank by closing in with Furious Advance, then go from the enhanced Basic Attack into Golden Cudgel's launch. While Golden Cudgel's marks remain, every Basic Attack that lands deals extra damage. Don't spend Protective Shroud on movement; casting it as the opponent goes for their answer skill makes the brawl easier to win. Rapacious Bite stacks Physical Attack and Cooldown Reduction for every monster killed, so keep clearing camps between ganks.",
+      "earlyGame": "Early on, Wukong spends most of his time clearing the jungle to build levels and items. When Furious Advance connects, his body double deals physical damage to the target, and a minion or monster low on Health is killed on the spot (Overlords and Tyrants excepted). Dashing into a camp combines moving and attacking in one cast. His base Critical Damage is modest, and while his items are thin his Basic Attacks do not reach their full weight. When he runs into the enemy jungler, whether Protective Shroud is ready decides whether to fight or back off.",
+      "midGame": "With Eternity Blade and Shadow Ripper done, his Critical Rate goes up substantially and the crits on his Basic Attacks get heavier. Eternity Blade raises Critical Damage the higher his Critical Rate is, so the two items are worth carrying together. Gank by closing in with Furious Advance, then go from the enhanced Basic Attack into Golden Cudgel's launch. While Golden Cudgel's marks remain, every Basic Attack that lands deals extra damage. Don't spend Protective Shroud on movement; casting it as the opponent goes for their answer skill makes the brawl easier to win. Rapacious Bite stacks Physical Attack and Cooldown Reduction for every monster killed, so keep clearing camps between ganks. Furious Advance's body double deals extra damage to Overlords and Tyrants, so work a dash in when taking those objectives too.",
       "teamfight": "Wukong goes in once your front line has started the fight and the enemy back line is less protected. Dive with Furious Advance, then after the enhanced Basic Attack launch the enemies around the target with Golden Cudgel, and keep spending marks with Basic Attacks. If Protective Shroud is still up, it can resist one enemy answer skill, which tells you whether to go for a second target.",
       "combos": [
         {
           "title": "Weave Skills Into Enhanced Attacks",
           "sequence": "Skill 2 (Furious Advance: dash and speed up) → Basic Attack (enhanced) → Skill 3 (Golden Cudgel: launch and marks) → Basic Attack (enhanced, spends a mark) → Skill 1 (Protective Shroud) → Basic Attack (enhanced)",
-          "description": "Each skill enhances his next Basic Attack, so alternating skills and Basic Attacks fits in more of those always-critical hits. Each Basic Attack on a target marked by Golden Cudgel spends a mark for extra damage. The aim is to land as many enhanced attacks as possible while the target is in the air."
+          "description": "Each skill enhances his next Basic Attack, so alternating skills and Basic Attacks fits in more of those charging strikes. Each Basic Attack on a target marked by Golden Cudgel spends a mark for extra damage. The aim is to land as many enhanced attacks as possible while the target is in the air."
         },
         {
           "title": "Resist, Then Answer",
@@ -16380,7 +16380,7 @@
       ]
     },
     "strengths": [
-      "Enhanced Basic Attacks after a skill always crit",
+      "Each skill turns his next Basic Attack into an enhanced strike that charges at the target",
       "Protective Shroud resists one enemy skill and grants invincibility and a shield",
       "Golden Cudgel launches nearby enemies and marks them for extra Basic Attack damage",
       "Protective Shroud and Furious Advance both boost his speed, for engaging or leaving"
@@ -16392,7 +16392,7 @@
       "Using a Basic Attack or skill cuts Furious Advance's leap short"
     ],
     "playstyle": {
-      "style": "Wukong's damage in the jungle comes from weaving skills and Basic Attacks together. Each skill enhances his next Basic Attack, a leap at the target that always lands as a critical hit. Resist one enemy skill with Protective Shroud and he gains brief invincibility and a shield, carrying him straight into the brawl.",
+      "style": "Wukong's damage in the jungle comes from weaving skills and Basic Attacks together. Each skill enhances his next Basic Attack, a charge at the target that deals heavy physical damage. Resist one enemy skill with Protective Shroud and he gains brief invincibility and a shield, carrying him straight into the brawl.",
       "suited": "Protective Shroud has to be up before the enemy skill arrives, so you need to read what the opponent will use and when. A correct read starts his counterattack; a wrong one leaves him one defensive tool short until the cooldown is back. His starting Critical Damage is modest, so another deciding factor is whether you can wait until items like Eternity Blade raise his crits."
     }
   },
@@ -17659,7 +17659,7 @@
             "Shield",
             "Movement"
           ],
-          "description": "Zhang Fei leaps to the target location and activates a mark, granting a shield that negates 650 (650 + 13% extra Health) damage to teammates within range.\nHe gains 3 Madness from using the skill and 1 extra Madness for each shield granted to teammates.",
+          "description": "Zhang Fei leaps to the target location and activates a mark, granting a shield that negates 700 (700 + 13% extra Health) damage to teammates within range.\nHe gains 3 Madness from using the skill and 1 extra Madness for each shield granted to teammates.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -17673,12 +17673,12 @@
               {
                 "label": "Shield",
                 "values": [
-                  "650",
-                  "775",
-                  "900",
-                  "1,025",
-                  "1,150",
-                  "1,275"
+                  "700",
+                  "840",
+                  "980",
+                  "1,120",
+                  "1,260",
+                  "1,400"
                 ]
               }
             ]
@@ -17731,12 +17731,12 @@
           {
             "label": "Shield",
             "values": [
-              "650",
-              "775",
-              "900",
-              "1,025",
-              "1,150",
-              "1,275"
+              "700",
+              "840",
+              "980",
+              "1,120",
+              "1,260",
+              "1,400"
             ]
           }
         ]
@@ -17746,7 +17746,7 @@
         "Shield",
         "Movement"
       ],
-      "description": "Zhang Fei leaps to the target location and activates a mark, granting a shield that negates 650 (650 + 13% extra Health) damage to teammates within range.\nHe gains 3 Madness from using the skill and 1 extra Madness for each shield granted to teammates.",
+      "description": "Zhang Fei leaps to the target location and activates a mark, granting a shield that negates 700 (700 + 13% extra Health) damage to teammates within range.\nHe gains 3 Madness from using the skill and 1 extra Madness for each shield granted to teammates.",
       "cooldown_text": "CD: 10s",
       "cd": "10s"
     },
@@ -23896,7 +23896,7 @@
       "counters": [
         {
           "hero_name": "Mi Yue",
-          "reason": "Mi Yue's Umbral Moon makes her immune to everything, so Kaizer's launch and slow simply do not land.",
+          "reason": "Mi Yue clears Vortex Brand's slow with Umbral Moon and uses Umbral Moon's speed boost to get away.",
           "hero_id": "121"
         },
         {
@@ -26493,7 +26493,7 @@
     },
     "passive": {
       "name": "Blast / Beastly Instincts",
-      "description": "While in human form, Pei's Basic Attack range is increased and each Basic Attack restores 5 Energy to him. His Basic Attack also deals an extra 30 (30 + 7% extra physical attack) magical damage. This extra damage can stack up to 3 times when attacking the same target within 3s.",
+      "description": "While in human form, Tigerous's Basic Attack range is increased and each Basic Attack restores 5 Energy to him. His Basic Attack also deals an extra 30 (30 + 7% extra physical attack) magical damage. This extra damage can stack up to 3 times when attacking the same target within 3s.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -26524,7 +26524,7 @@
             "Enhance",
             "Damage"
           ],
-          "description": "While in human form, Pei's Basic Attack range is increased and each Basic Attack restores 5 Energy to him. His Basic Attack also deals an extra 30 (30 + 7% extra physical attack) magical damage. This extra damage can stack up to 3 times when attacking the same target within 3s.",
+          "description": "While in human form, Tigerous's Basic Attack range is increased and each Basic Attack restores 5 Energy to him. His Basic Attack also deals an extra 30 (30 + 7% extra physical attack) magical damage. This extra damage can stack up to 3 times when attacking the same target within 3s.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -26591,7 +26591,7 @@
     },
     "skill1": {
       "name": "Striker Stance / Roaring Tiger Stance",
-      "description": "Pei fires Inner Energy in the target direction, dealing 275 (275 + 130% extra physical attack) (+ 8% of target's current Health) magical damage to enemies in its path, and slowing them by 25% for 1.5s.\nRecovers 20 Energy when Skill 1 hits.",
+      "description": "Tigerous fires Inner Energy in the target direction, dealing 275 (275 + 130% extra physical attack) (+ 8% of target's current Health) magical damage to enemies in its path, and slowing them by 25% for 1.5s.\nRecovers 20 Energy when Skill 1 hits.",
       "forms": [
         {
           "form_name": "Human Form",
@@ -26601,7 +26601,7 @@
             "Slow",
             "Damage"
           ],
-          "description": "Pei fires Inner Energy in the target direction, dealing 275 (275 + 130% extra physical attack) (+ 8% of target's current Health) magical damage to enemies in its path, and slowing them by 25% for 1.5s.\nRecovers 20 Energy when Skill 1 hits.",
+          "description": "Tigerous fires Inner Energy in the target direction, dealing 275 (275 + 130% extra physical attack) (+ 8% of target's current Health) magical damage to enemies in its path, and slowing them by 25% for 1.5s.\nRecovers 20 Energy when Skill 1 hits.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -26655,7 +26655,7 @@
           "tags": [
             "Damage"
           ],
-          "description": "Pei swipes at the target, dealing 300 (300 + 130% extra physical attack) physical damage. An extra 1% damage is dealt to the target for every 1% of their lost Health.\nIf this skill defeats the target enemy, he recovers 20 Energy.",
+          "description": "Tigerous swipes at the target, dealing 300 (300 + 130% extra physical attack) physical damage. An extra 1% damage is dealt to the target for every 1% of their lost Health.\nIf this skill defeats the target enemy, he recovers 20 Energy.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -26737,7 +26737,7 @@
     },
     "skill2": {
       "name": "Guarding Stance / Leaping Tiger Stance",
-      "description": "Pei envelops himself in Beastly Instincts, dealing 100 (100 + 70% extra physical attack) magical damage to nearby enemies while creating a shield that negates 450 (450 + 170% extra physical attack) damage and increasing his Attack Speed by 30% for 5s.\nWhile the shield is active, he deals 20 (20 + 14% extra physical attack) magical damage to nearby enemies every 0.5s.",
+      "description": "Tigerous envelops himself in Beastly Instincts, dealing 100 (100 + 70% extra physical attack) magical damage to nearby enemies while creating a shield that negates 450 (450 + 170% extra physical attack) damage and increasing his Attack Speed by 30% for 5s.\nWhile the shield is active, he deals 20 (20 + 14% extra physical attack) magical damage to nearby enemies every 0.5s.",
       "forms": [
         {
           "form_name": "Human Form",
@@ -26748,7 +26748,7 @@
             "Enhance",
             "Damage"
           ],
-          "description": "Pei envelops himself in Beastly Instincts, dealing 100 (100 + 70% extra physical attack) magical damage to nearby enemies while creating a shield that negates 450 (450 + 170% extra physical attack) damage and increasing his Attack Speed by 30% for 5s.\nWhile the shield is active, he deals 20 (20 + 14% extra physical attack) magical damage to nearby enemies every 0.5s.",
+          "description": "Tigerous envelops himself in Beastly Instincts, dealing 100 (100 + 70% extra physical attack) magical damage to nearby enemies while creating a shield that negates 450 (450 + 170% extra physical attack) damage and increasing his Attack Speed by 30% for 5s.\nWhile the shield is active, he deals 20 (20 + 14% extra physical attack) magical damage to nearby enemies every 0.5s.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -26803,7 +26803,7 @@
             "Movement",
             "Damage"
           ],
-          "description": "Pei pounces in the target direction, dealing 160 (160 + 70% extra physical attack) physical damage to enemies in his path. If he pounces into terrain, he will latch on for 1s, during which he can pounce again by using the movement wheel, dealing 320 (320 + 140% extra physical attack) physical damage to enemies in his path.\nIf his pounce hits any enemy, he recovers 20 Energy and reduces Skill 2's cooldown by 30%.",
+          "description": "Tigerous pounces in the target direction, dealing 160 (160 + 70% extra physical attack) physical damage to enemies in his path. If he pounces into terrain, he will latch on for 1s, during which he can pounce again by using the movement wheel, dealing 320 (320 + 140% extra physical attack) physical damage to enemies in his path.\nIf his pounce hits any enemy, he recovers 20 Energy and reduces Skill 2's cooldown by 30%.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -26919,7 +26919,7 @@
     },
     "skill3": {
       "name": "Tiger Form / Human Form",
-      "description": "Pei switches to tiger form, gaining 15% Movement Speed for 1s and enhancing his next 2 Basic Attacks for 5s.\nFirst Enhanced Basic Attack: He dashes at the target, dealing 185 (20 + 100% physical attack) physical damage and inflicting them with extreme slow. After using the first enhanced Basic Attack, the duration of the second will change to 5s.\nSecond Enhanced Basic Attack: He deals 185 (20 + 100% physical attack) magical damage to enemies within range in front of him.",
+      "description": "Tigerous switches to tiger form, gaining 15% Movement Speed for 1s and enhancing his next 2 Basic Attacks for 5s.\nFirst Enhanced Basic Attack: He dashes at the target, dealing 185 (20 + 100% physical attack) physical damage and inflicting them with extreme slow. After using the first enhanced Basic Attack, the duration of the second will change to 5s.\nSecond Enhanced Basic Attack: He deals 185 (20 + 100% physical attack) magical damage to enemies within range in front of him.",
       "forms": [
         {
           "form_name": "Human Form",
@@ -26929,7 +26929,7 @@
             "Switch",
             "Enhance"
           ],
-          "description": "Pei switches to tiger form, gaining 15% Movement Speed for 1s and enhancing his next 2 Basic Attacks for 5s.\nFirst Enhanced Basic Attack: He dashes at the target, dealing 185 (20 + 100% physical attack) physical damage and inflicting them with extreme slow. After using the first enhanced Basic Attack, the duration of the second will change to 5s.\nSecond Enhanced Basic Attack: He deals 185 (20 + 100% physical attack) magical damage to enemies within range in front of him.",
+          "description": "Tigerous switches to tiger form, gaining 15% Movement Speed for 1s and enhancing his next 2 Basic Attacks for 5s.\nFirst Enhanced Basic Attack: He dashes at the target, dealing 185 (20 + 100% physical attack) physical damage and inflicting them with extreme slow. After using the first enhanced Basic Attack, the duration of the second will change to 5s.\nSecond Enhanced Basic Attack: He deals 185 (20 + 100% physical attack) magical damage to enemies within range in front of him.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -26976,7 +26976,7 @@
             "Switch",
             "Enhance"
           ],
-          "description": "Pei switches to Human Form, gaining 15% Movement Speed for 1s and enhancing his next Basic Attack for 5s.\nThe enhanced Basic Attack allows him to fire a stronger Inner Energy at the target, dealing 265 (100 + 100% physical attack) magical damage to the target and enemies in a cone-shaped area behind them.",
+          "description": "Tigerous switches to Human Form, gaining 15% Movement Speed for 1s and enhancing his next Basic Attack for 5s.\nThe enhanced Basic Attack allows him to fire a stronger Inner Energy at the target, dealing 265 (100 + 100% physical attack) magical damage to the target and enemies in a cone-shaped area behind them.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -29588,7 +29588,7 @@
         "Enhance"
       ],
       "cooldown_text": "CD: 10s | Mana: 60",
-      "description": "Select a teammate: Shield Eternal dashes to the target, then shelters them, granting both himself and the teammate a shield that negates 900 (900 + 18% extra Health) damage for 6s (distributed inversely proportional to both heroes' Health). The teammate controls both heroes' movement during this time (Movement Speed is 95% of the average of both heroes' Movement Speed).\nSelect an allied tower or any tower ruins: Shield Eternal becomes a turret for 6s. During this time, he is untargetable and recovers 125 (125 + 2.5% extra Health) Health per second, while also restoring the same amount of Health to the tower and granting it a shield that negates 600 (600 + 12% extra Health) damage. Use again to exit turret mode. Turret mode has an independent 15s cooldown.\nThe teammate can cancel the sheltering at any time by dismounting Shield Eternal or by using a movement skill with very long range. After 3s, Shield Eternal can also cancel it, refunding up to 50% of the cooldown based on the shelter duration.",
+      "description": "Select a teammate: Shield Eternal dashes to the target, then shelters them, granting both himself and the teammate a shield that negates 1000 (1000 + 19% extra Health) damage for 6s (distributed inversely proportional to both heroes' Health). The teammate controls both heroes' movement during this time (Movement Speed is 95% of the average of both heroes' Movement Speed).\nSelect an allied tower or any tower ruins: Shield Eternal becomes a turret for 6s. During this time, he is untargetable and recovers 125 (125 + 2.5% extra Health) Health per second, while also restoring the same amount of Health to the tower and granting it a shield that negates 600 (600 + 12% extra Health) damage. Use again to exit turret mode. Turret mode has an independent 15s cooldown.\nThe teammate can cancel the sheltering at any time by dismounting Shield Eternal or by using a movement skill with very long range. After 3s, Shield Eternal can also cancel it, refunding up to 50% of the cooldown based on the shelter duration.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -29613,12 +29613,12 @@
           {
             "label": "Total Shield",
             "values": [
-              "900",
-              "1080",
-              "1260",
-              "1440",
-              "1620",
-              "1800"
+              "1000",
+              "1200",
+              "1400",
+              "1600",
+              "1800",
+              "2000"
             ]
           },
           {
@@ -31453,7 +31453,7 @@
         },
         {
           "hero_name": "Nakoruru",
-          "reason": "Nakoruru's charge slows the enemies it hits, so a hero Haya links to cannot walk out of Moonscape Mirage.",
+          "reason": "Nakoruru's charge slows the enemies it hits, so a hero Haya links to cannot get far enough away to break Moonscape Mirage's link.",
           "hero_id": "162"
         }
       ],
@@ -31512,7 +31512,7 @@
         "Enhance",
         "Damage"
       ],
-      "description": "Haya carries up to 3 moon crystals. Using Crescent Wave or Wayward Rays consumes 1 moon crystal. Once all are used, the skills enter full cooldown, and she gains an enhanced Basic Attack that fires 3 extra orbs, each dealing 50 (50 + 10% magical attack) magical damage. Targets hit by Crescent Wave or Wayward Rays will be marked, and hitting them again will trigger different effects.",
+      "description": "Evernight Aspiration carries up to 3 moon crystals. Using Crescent Wave or Wayward Rays consumes 1 moon crystal. Once all are used, the skills enter full cooldown, and she gains an enhanced Basic Attack that fires 3 extra orbs, each dealing 25 (25 + 6% magical attack) magical damage. Targets hit by Crescent Wave or Wayward Rays will be marked, and hitting them again will trigger different effects.",
       "name": "Moon's Farewell",
       "cooldown_text": "",
       "table": {
@@ -31524,8 +31524,8 @@
           {
             "label": "Base Damage",
             "values": [
-              "50",
-              "100"
+              "25",
+              "50"
             ]
           }
         ]
@@ -31537,9 +31537,10 @@
       "mana_cost": "30",
       "tags": [
         "Damage",
-        "Damage"
+        "Damage",
+        "Slow"
       ],
-      "description": "Haya unleashes a beam of moonlight forward, dealing 350 (350 + 75% magical attack) magical damage.\nIf the beam triggers a mark, the target also takes 100 (100 + 22% magical attack) true damage.",
+      "description": "Evernight Aspiration unleashes a beam of moonlight forward, dealing 350 (350 + 70% magical attack) magical damage and inflicting 7.5% slow for 1s. This effect can stack. If the beam triggers a mark, the target also takes 100 (100 + 18% magical attack) true damage.\nWhile Evernight Aspiration is inside a mirage, her Skill 1 rebounds off walls and can travel farther than the skill's usual range. If it hits an enemy after rebounding or beyond the skill's usual range, it deals 1/3 damage. If it hits Evernight Aspiration, she recovers 200 (200 + 3% extra Health) Health.",
       "name": "Crescent Wave",
       "cooldown_text": "CD: 7s | Mana: 30",
       "table": {
@@ -31573,6 +31574,28 @@
               "180",
               "200"
             ]
+          },
+          {
+            "label": "Slow",
+            "values": [
+              "7.5%",
+              "9%",
+              "10.5%",
+              "12%",
+              "13.5%",
+              "15%"
+            ]
+          },
+          {
+            "label": "Base Recovery",
+            "values": [
+              "200",
+              "240",
+              "280",
+              "320",
+              "360",
+              "400"
+            ]
           }
         ]
       }
@@ -31586,7 +31609,7 @@
         "Crowd Control",
         "Damage"
       ],
-      "description": "Haya unleashes 3 glazed orbs, the first dealing 120 (120 + 22% magical attack) magical damage, and the next 2 dealing 60 (60 + 11% magical attack) magical damage. She also gains a shield that negates 250 (250 + 40% magical attack) damage for 3s and gradually gains Movement Speed over the next 2s, maxing out at a 30% increase. If she hits marked enemies, they will be stunned for 0.5s. Subsequent hits will only inflict 50% of the stun effect.",
+      "description": "Evernight Aspiration unleashes 3 glazed orbs, the first dealing 120 (120 + 24% magical attack) magical damage, and the next 2 dealing 55 (55 + 11% magical attack) magical damage. She also gains a shield that negates 250 (250 + 40% extra magical attack) damage for 3s and gradually gains Movement Speed over the next 2s, maxing out at a 30% increase. If marks are triggered, she deals 1 orb of damage to the target and stuns her main target for 1/3s.",
       "name": "Wayward Rays",
       "cooldown_text": "CD: 7s | Mana: 30",
       "table": {
@@ -31613,12 +31636,12 @@
           {
             "label": "Subsequent Damage",
             "values": [
-              "60",
-              "72",
-              "84",
-              "96",
-              "108",
-              "120"
+              "55",
+              "66",
+              "77",
+              "88",
+              "99",
+              "110"
             ]
           },
           {
@@ -31640,11 +31663,11 @@
       "cd": "75s",
       "mana_cost": "70",
       "tags": [
-        "Dreamscape",
+        "Mirage",
         "Cooldown",
         "Shield"
       ],
-      "description": "Haya links to a hero for 1.5s, gaining 50% damage reduction. The link breaks if they move too far apart, refunding 75% of Moonscape Mirage's cooldown. If the link remains unbroken after 1.5s, both enter the mirage, granting her a shield that negates 300 (300 + 70% magical attack) damage.\nWhile inside the mirage, her skill cooldowns are reduced by 50%. If she uses Moonscape Mirage again while inside the mirage, she moves 700 units away from the target.",
+      "description": "Evernight Aspiration links to a hero, gaining 30% damage reduction while linked. After 1.5s, she and her target enter a mirage. Upon entering, she gains a shield that negates 470 (470 + 7% extra Health) damage. While in the mirage, her cooldowns are 60% shorter. If either she or the hero she is linked with exceeds a certain distance from the other, the link will sever, refunding 75% of this skill's cooldown.\nIf she uses this skill again while inside a mirage, she will dash in the specified direction. If she hits the boundary of the mirage, she will exit from the other side.",
       "name": "Moonscape Mirage",
       "cooldown_text": "CD: 75s | Mana: 70",
       "table": {
@@ -31655,19 +31678,19 @@
         ],
         "rows": [
           {
-            "label": "Base Shield",
+            "label": "Damage Reduction",
             "values": [
-              "300",
-              "540",
-              "780"
+              "30%",
+              "45%",
+              "60%"
             ]
           },
           {
-            "label": "Damage Reduction",
+            "label": "Base Shield",
             "values": [
-              "50%",
-              "60%",
-              "70%"
+              "470",
+              "705",
+              "940"
             ]
           },
           {
@@ -31684,8 +31707,8 @@
     },
     "strategy": {
       "earlyGame": "Her main poke is landing Crescent Wave's beam from as far away as it reaches, then hitting the marked target again to add true damage. While crystals remain she can chain Crescent Wave and Wayward Rays, but once they are used up both go on full cooldown. Wayward Rays comes with a shield and a speed boost, so keep one cast in reserve for escaping when the enemy jungler might be near. Until she has her ultimate, don't overextend; fight by turning back opponents who walk up to her with the marked stun.",
-      "midGame": "Once she learns Moonscape Mirage, she can cut a chosen target off from their team. Move with your jungler and link enemies who come to take vision or a mid laner left alone. If the link holds, you both enter the mirage, and the shortened cooldowns let her pour Wayward Rays' stuns and Crescent Wave's true damage onto them. The link breaks with distance, so targets who have just used a movement skill are easier to keep tethered. Linking a sturdy frontliner can leave her unable to finish them inside, so choose carefully.",
-      "teamfight": "Don't walk in from the front; stay behind your front line, hand out marks, and keep Wayward Rays' shield in reserve. When an enemy assassin dives your back line, link them with Moonscape Mirage and take them into the mirage, away from your allies. Recasting it inside moves her away from them so she can reset. On offense, stop an enemy who stepped too far forward with the marked stun from Crescent Wave and Wayward Rays, and finish them with your team. Her area damage is weak, so she does more by focusing one target than by firing into a crowd.",
+      "midGame": "Once she learns Moonscape Mirage, she can cut a chosen target off from their team. Move with your jungler and link enemies who come to take vision or a mid laner left alone. If the link holds, you both enter the mirage, and the shortened cooldowns let her pour Wayward Rays' stuns and Crescent Wave's true damage onto them. Inside the mirage, Crescent Wave rebounds off walls, and if the returning beam hits Haya, she recovers Health. A beam that has rebounded deals reduced damage, so land the first pass on the target. The link breaks with distance, so targets who have just used a movement skill are easier to keep tethered. Linking a sturdy frontliner can leave her unable to finish them inside, so choose carefully.",
+      "teamfight": "Don't walk in from the front; stay behind your front line, hand out marks, and keep Wayward Rays' shield in reserve. When an enemy assassin dives your back line, link them with Moonscape Mirage and take them into the mirage, away from your allies. Recasting it inside dashes her in the direction you choose, and if she hits the edge of the mirage she comes out the other side, so she can reset her distance from that enemy. On offense, stop an enemy who stepped too far forward with the marked stun from Crescent Wave and Wayward Rays, and finish them with your team. Her area damage is weak, so she does more by focusing one target than by firing into a crowd.",
       "combos": [
         {
           "title": "Marked Stun Into the Enhanced Attack",
@@ -31699,8 +31722,8 @@
         },
         {
           "title": "Peel an Enemy Off an Ally",
-          "sequence": "Skill 3 (link to the enemy on your ally) → enter the mirage → Skill 3 (recast to move away from them)",
-          "description": "Linking Moonscape Mirage to an enemy who dove your back line reduces the damage she takes while linked, so she can take the hits instead. Once inside the mirage, that enemy is gone from around your allies, and recasting Moonscape Mirage moves her away from them to reset."
+          "sequence": "Skill 3 (link to the enemy on your ally) → enter the mirage → Skill 3 (recast to dash in the chosen direction)",
+          "description": "Linking Moonscape Mirage to an enemy who dove your back line reduces the damage she takes while linked, so she can hold out until the mirage opens. Once inside the mirage, that enemy is gone from around your allies, and recasting Moonscape Mirage dashes her in the direction you choose to reset the distance."
         }
       ]
     },
@@ -36118,7 +36141,7 @@
         "Speed Up",
         "Enhance"
       ],
-      "description": "Luara gains 60 Movement Speed that diminishes over 1.5s and a serpent blade. While the serpent blade is active, she gains a brief Movement Speed burst and can leap over a wall once.\nThe serpent blade attacks targets continuously, dealing 60 (35 + 15% physical attack) physical damage (attack speed scales with her Attack Speed).\nEvery 3 serpent blade attacks count as 1 Basic Attack. Attacks grant vision of the attacked target, and deal 50% damage to secondary targets.",
+      "description": "Luara gains 60 Movement Speed that diminishes over 2s and a serpent blade. While the serpent blade is active, she gains a brief Movement Speed burst and can leap over a wall once.\nThe serpent blade attacks targets continuously, dealing 53 (30 + 14% physical attack) physical damage (attack speed scales with her Attack Speed).\nEvery 3 serpent blade attacks count as 1 Basic Attack. Attacks grant vision of the attacked target, and deal 50% damage to secondary targets.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -36143,12 +36166,12 @@
           {
             "label": "Base Damage",
             "values": [
-              "35",
+              "30",
+              "36",
               "42",
-              "49",
-              "56",
-              "63",
-              "70"
+              "48",
+              "54",
+              "60"
             ]
           },
           {
@@ -36175,7 +36198,7 @@
         "Damage",
         "Slow"
       ],
-      "description": "Luara summons the Fire Serpent at the target location. After a short delay, the Fire Serpent charges at her, dealing 450 (450 + 140% extra physical attack) magical damage to enemies in its path, slowing them by 25% for 2s, and pulling them back slightly (not considered a crowd control effect).\nIf Luara has active serpent blades, the serpent blades immediately attack enemies hit by the Fire Serpent. If she does not have active serpent blades, 25% of Skill 2's Cooldown is returned.",
+      "description": "Luara summons the Fire Serpent at the target location. After a short delay, the Fire Serpent charges at her, dealing 400 (400 + 130% extra physical attack) magical damage to enemies in its path, slowing them by 25% for 2s, and pulling them back slightly (not considered a crowd control effect).\nIf Luara has active serpent blades, the serpent blades immediately attack enemies hit by the Fire Serpent. If she does not have active serpent blades, 25% of Skill 2's Cooldown is returned.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -36200,12 +36223,12 @@
           {
             "label": "Base Damage",
             "values": [
-              "450",
-              "540",
-              "630",
+              "400",
+              "480",
+              "560",
+              "640",
               "720",
-              "810",
-              "900"
+              "800"
             ]
           },
           {
@@ -36393,7 +36416,7 @@
         "Recovery",
         "Damage"
       ],
-      "description": "Ata's lost Health is stored in a buffer for 7s, and he recovers Health from the buffer equal to 40%/20% of the damage he deals to enemy heroes / non-hero units respectively (recovery is increased by 1%/0.5% for every 1,000 extra Health). After 7s, Ata's buffered Health will diminish by 3% Health per second. Basic Attacks deal 70 (70 + 35% extra physical attack) extra physical damage.",
+      "description": "White Anchor's lost Health is stored in a buffer for 7s, and he recovers Health from the buffer equal to 40%/20% of the damage he deals to enemy heroes / non-hero units respectively (recovery is increased by 1%/0.5% for every 1,000 extra Health). After 7s, White Anchor's buffered Health will diminish by 3% Health per second. Basic Attacks deal 70 (70 + 35% extra physical attack) extra physical damage.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -36420,7 +36443,7 @@
         "Immunity",
         "Damage"
       ],
-      "description": "Ata leaps and slams his anchor into the ground, dealing 435 (435 + 12% extra Health) physical damage. He then bounces forward, dealing the same amount of physical damage and launching enemies within range for 0.5s.\nIf he hits multiple enemies, the damage is reduced by 20% for each additional enemy, down to 60% of the initial damage. Deals 30% extra damage to minions.\nAfter the bounce, he rolls in the target direction. He gains crowd control immunity while using this skill.",
+      "description": "White Anchor leaps and slams his anchor into the ground, dealing 435 (435 + 12% extra Health) physical damage. He then bounces forward, dealing the same amount of physical damage and launching enemies within range for 0.5s.\nIf he hits multiple enemies, the damage is reduced by 20% for each additional enemy, down to 60% of the initial damage. Deals 30% extra damage to minions.\nAfter the bounce, he rolls in the target direction. He gains crowd control immunity while using this skill.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -36466,7 +36489,7 @@
         "Movement",
         "Damage"
       ],
-      "description": "Ata hurls his anchor in the target direction, dealing 225 (225 + 70% extra physical attack) physical damage to enemies in its path and reducing their Movement Speed by 30% for 1.5s. If the anchor hits a wall, Ata will pull himself and any enemies in his path to the wall and smash into it, dealing 250 (250 + 10% extra Health) physical damage and stunning any enemies smashed for 0.5s.\nPassive: Using Skill 2 enhances the next Basic Attack, pulling the target enemy to Ata.",
+      "description": "White Anchor hurls his anchor in the target direction, dealing 225 (225 + 70% extra physical attack) physical damage to enemies in its path and reducing their Movement Speed by 30% for 1.5s. If the anchor hits a wall, White Anchor will pull himself and any enemies in his path to the wall and smash into it, dealing 250 (250 + 10% extra Health) physical damage and stunning any enemies smashed for 0.5s.\nPassive: Using Skill 2 enhances the next Basic Attack, pulling the target enemy to White Anchor.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -36534,7 +36557,7 @@
         "Damage",
         "Immunity"
       ],
-      "description": "Ata erects a high wall in a cone-shaped target area that blocks heroes and lasts for 4s. When erected, the wall deals 350 (350 + 120% extra physical attack) physical damage to enemies in front of him.\nWhile using the Ultimate, he gains crowd control immunity.",
+      "description": "White Anchor erects a high wall in a cone-shaped target area that blocks heroes and lasts for 4s. When erected, the wall deals 350 (350 + 120% extra physical attack) physical damage to enemies in front of him.\nWhile using the Ultimate, he gains crowd control immunity.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -39593,7 +39616,7 @@
         "Heal",
         "Slow"
       ],
-      "description": "Flowborn gains 90 Movement Speed and continuously unleashes 8 sound waves in the target direction, recovering 60 (60 + 0.9% extra Health) Health when they hit.\nHits an enemy: Deals 92 (92 + 14% magical attack) magical damage.\nHits an ally: Restores 60 (60 + 9% extra magical attack) Health.\nHits a wall: Ricochets up to 3 times, creating new sound waves that deal 75% damage.\nFlowborn can spend 5 stacks of Flow to use an additional Lingering Melody.",
+      "description": "Flowborn gains 90 Movement Speed and continuously unleashes 8 sound waves in the target direction, recovering 60 (60 + 0.9% extra Health) Health when they hit.\nHits an enemy: Deals 88 (88 + 13% magical attack) magical damage.\nHits an ally: Restores 60 (60 + 9% extra magical attack) Health.\nHits a wall: Ricochets up to 3 times, creating new sound waves that deal 75% damage.\nFlowborn can spend 5 stacks of Flow to use an additional Lingering Melody.",
       "name": "Lingering Melody",
       "cooldown_text": "CD: 25s | Mana: 65",
       "table": {
@@ -39614,9 +39637,9 @@
           {
             "label": "Base Damage",
             "values": [
-              "92",
-              "138",
-              "184"
+              "88",
+              "132",
+              "176"
             ]
           },
           {
