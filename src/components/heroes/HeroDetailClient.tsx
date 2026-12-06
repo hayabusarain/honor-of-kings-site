@@ -1347,6 +1347,10 @@ export function HeroDetailClient({ profile, baseStats, campStats, statsDiff, her
                 const activeFormIndex = activeFormIndices[idx] || 0;
                 const activeForm = skill.forms && skill.forms.length > 0 ? skill.forms[activeFormIndex] : skill;
                 const skillName = activeForm.name || activeForm.skill_name || skill.name || skill.skill_name;
+                // タグも名前と同じく、選んでいる形態のものを出す。形態にタグが無いときだけスキル全体のタグに戻る。
+                // 以前は skill.tags 固定で、タイガー・李信などの形態ごとのタグが一度も出ていなかった（2026-12-07）。
+                // 空配列（英語のアテナの勝利の叫び）は「タグ無し」として扱い、ほかの形態のタグを借りない
+                const skillTags = activeForm.tags !== undefined ? activeForm.tags : skill.tags;
                 return (
                   <div key={idx} className="flex flex-col bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden transition-all">
                     <div
@@ -1397,9 +1401,9 @@ export function HeroDetailClient({ profile, baseStats, campStats, statsDiff, her
                           )}
                         </div>
                         <h3 className="mt-1 text-base font-bold leading-snug text-slate-900 break-words">{skillName}</h3>
-                        {skill.tags && skill.tags.length > 0 && (
+                        {skillTags && skillTags.length > 0 && (
                           <div className="flex flex-wrap gap-1 mt-1.5">
-                            {(Array.isArray(skill.tags) ? skill.tags : (typeof skill.tags === 'string' ? skill.tags.split(',').map((t: string) => t.trim()) : [])).map((tag: string, tIdx: number) => (
+                            {(Array.isArray(skillTags) ? skillTags : (typeof skillTags === 'string' ? skillTags.split(',').map((t: string) => t.trim()) : [])).map((tag: string, tIdx: number) => (
                               <span key={tIdx} className="px-1.5 bg-slate-100 text-slate-600 text-sm font-bold rounded">
                                 {translateSkillTag(tag, locale)}
                               </span>

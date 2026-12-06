@@ -5024,24 +5024,24 @@
       "synergy": [
         {
           "hero_name": "Dolia",
-          "reason": "Dolia's Celestial Melody resets Mi Yue's longest cooldown, handing her a second Umbral Moon.",
+          "reason": "Dolia's Celestial Melody resets Raveness's longest cooldown, handing her a second Umbral Moon.",
           "hero_id": "159"
         },
         {
           "hero_name": "Bai Qi",
-          "reason": "Bai Qi pulls enemies in and taunts them, so Mi Yue's Ravenous Tether stays linked instead of snapping.",
+          "reason": "Bai Qi pulls enemies in and taunts them, so Raveness's Ravenous Tether stays linked instead of snapping.",
           "hero_id": "120"
         }
       ],
       "counters": [
         {
           "hero_name": "Sun Ce",
-          "reason": "Sun Ce stacks slows and then launches with his ship explosion, leaving Mi Yue nowhere to move.",
+          "reason": "Sun Ce stacks slows and then launches with his ship explosion, leaving Raveness nowhere to move.",
           "hero_id": "510"
         },
         {
           "hero_name": "Marco Polo",
-          "reason": "Marco Polo stacks Destruction with every hit, and the true damage that follows cuts straight through Mi Yue's defenses.",
+          "reason": "Marco Polo stacks Destruction with every hit, and the true damage that follows cuts straight through Raveness's defenses.",
           "hero_id": "132"
         }
       ],
@@ -5300,7 +5300,7 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "Once Ravenous Tether is available, Mi Yue can start trading in the clash lane. Keep trading from the start to build up her servants. Don't chase a retreating opponent; use Dark Transfer's second strike to get safely back to the wave.",
+      "earlyGame": "Once Ravenous Tether is available, Raveness can start trading in the clash lane. Keep trading from the start to build up her servants. Don't chase a retreating opponent; use Dark Transfer's second strike to get safely back to the wave.",
       "midGame": "Her main role becomes holding one-on-ones in a side lane. Push the clash lane wave and meet the fighter who comes to stop her with a war of attrition started by Ravenous Tether. Even if the enemy jungler joins for a two-on-one, Umbral Moon strips the debuffs on her and leaves her untargetable for a short while, so she can slip out of their focus and then turn around. Making a habit of using it after seeing an enemy assassin dive cuts down on deaths. Rather than forcing herself into Tyrant fights, taking a tower on the other side of the map is more her style.",
       "teamfight": "Don't walk in from the front; her first move is linking Ravenous Tether to the enemy's main fighter or marksman from the side. The tether steals a little of their attack and slows them, so they cannot fight at full strength. When the enemy turns toward her, back off with Dark Transfer's second strike, and against anyone who chases, use Umbral Moon to open distance while they cannot target her. While she has plenty of servants, she heals just by walking around, so dragging the fight out is itself a way to win.",
       "combos": [
@@ -5327,7 +5327,7 @@
       "She suits small fights and has less impact in head-on teamfights"
     ],
     "playstyle": {
-      "style": "Mi Yue summons shadow servants every time she uses a skill, wearing enemies down with their automatic attacks and her tether. Ravenous Tether steals attack from the linked enemy while she keeps healing. Her ultimate, Umbral Moon, clears her debuffs as she vanishes into the shadows, and for a moment she cannot be targeted, letting her slip an enemy's targeted key ability and reset.",
+      "style": "Raveness (Mi Yue) summons shadow servants every time she uses a skill, wearing enemies down with their automatic attacks and her tether. Ravenous Tether steals attack from the linked enemy while she keeps healing. Her ultimate, Umbral Moon, clears her debuffs as she vanishes into the shadows, and for a moment she cannot be targeted, letting her slip an enemy's targeted key ability and reset.",
       "suited": "She suits players who want to pressure with both her servants and herself and win long brawls. She has no way to stop enemies, so vanishing with Umbral Moon at the dangerous moment is the core of her staying power. She does better holding one-on-ones in a side lane than in head-on teamfights."
     }
   },
@@ -8176,24 +8176,24 @@
       "synergy": [
         {
           "hero_name": "Lian Po",
-          "reason": "Lian Po's Tremor Smash launches everyone in range, opening the exact window Li Bai needs for Flickering Flurry.",
+          "reason": "Lian Po's Tremor Smash launches everyone in range, opening the exact window Lyricist needs for Flickering Flurry.",
           "hero_id": "105"
         },
         {
           "hero_name": "Dun",
-          "reason": "Dun's Wind Slash chains a slow into a launch, holding targets still long enough for Li Bai to close in.",
+          "reason": "Dun's Wind Slash chains a slow into a launch, holding targets still long enough for Lyricist to close in.",
           "hero_id": "126"
         }
       ],
       "counters": [
         {
           "hero_name": "Mozi",
-          "reason": "Mozi's barrier stuns anything touching it, so Li Bai, who can only close by dashing, gets locked down on entry.",
+          "reason": "Mozi's barrier stuns anything touching it, so Lyricist, who can only close by dashing, gets locked down on entry.",
           "hero_id": "108"
         },
         {
           "hero_name": "Donghuang",
-          "reason": "Donghuang's Forsaken Contract suppresses Li Bai when he dives in alone, forcing him to share all damage taken.",
+          "reason": "Donghuang's Forsaken Contract suppresses Lyricist when he dives in alone, forcing him to share all damage taken.",
           "hero_id": "187"
         }
       ],
@@ -8416,9 +8416,9 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "Li Bai needs Sword Energy to use Flickering Flurry, so his ways to engage from the jungle are limited until he learns his ultimate. Leave early buff contests to his team and keep clearing along a safe route. Making a habit of weaving basic attacks into his clear to keep Sword Energy up prevents moments where his ultimate is not ready when needed. If the enemy jungler invades, don't force a fight; use the third Stupor Slash to return to his starting point and leave.",
+      "earlyGame": "Lyricist needs Sword Energy to use Flickering Flurry, so his ways to engage from the jungle are limited until he learns his ultimate. Leave early buff contests to his team and keep clearing along a safe route. Making a habit of weaving basic attacks into his clear to keep Sword Energy up prevents moments where his ultimate is not ready when needed. If the enemy jungler invades, don't force a fight; use the third Stupor Slash to return to his starting point and leave.",
       "midGame": "Before ganking with Flickering Flurry, hit nearby minions or monsters and go in at full Sword Energy. The flow is stunning with Stupor Slash's dash, lowering defense with Stroke of Genius's edge, then slashing with Flickering Flurry unlocked by the enhanced state. After the kill, return with the third Stupor Slash and leave before the counterattack. He is untargetable during Stroke of Genius and Flickering Flurry, so he can slash while dodging enemy skills. Even with his items complete, avoid diving at the start of a teamfight. If enemy crowd control is still available when his untargetable window ends, he is easily caught and killed. Wait in a side bush until the enemy's lockdown skills are used on his team, then go in with Stupor Slash the moment their formation breaks. Flickering Flurry deals less damage when it hits multiple enemy heroes, so aim for one isolated target rather than a group.",
-      "teamfight": "Li Bai spends a long time waiting. Hold back the urge to go in as soon as the fight starts, and only move after confirming that the enemy's stuns and pulls have been used on his team. When he goes in, follow Stupor Slash's dash by making enemies step on Stroke of Genius's edge, then slash the key back-liner with Flickering Flurry. After the slashes, use the third Stupor Slash to return out of the fight, then hit nearby minions to rebuild Sword Energy before his next turn.",
+      "teamfight": "Lyricist spends a long time waiting. Hold back the urge to go in as soon as the fight starts, and only move after confirming that the enemy's stuns and pulls have been used on his team. When he goes in, follow Stupor Slash's dash by making enemies step on Stroke of Genius's edge, then slash the key back-liner with Flickering Flurry. After the slashes, use the third Stupor Slash to return out of the fight, then hit nearby minions to rebuild Sword Energy before his next turn.",
       "combos": [
         {
           "title": "Build Sword Energy, Then Strike",
@@ -8443,7 +8443,7 @@
       "Waiting too long between Stupor Slash casts leaves him unable to return and stranded among enemies"
     ],
     "playstyle": {
-      "style": "Li Bai is a jungler who builds Sword Energy with basic attacks before unleashing his ultimate, Flickering Flurry. At full Sword Energy he enters an enhanced state, gaining physical attack and unlocking Flickering Flurry. He dashes in twice with Stupor Slash and returns to his original location on the third cast, so he sets his own path in and out.",
+      "style": "Lyricist (Li Bai) is a jungler who builds Sword Energy with basic attacks before unleashing his ultimate, Flickering Flurry. At full Sword Energy he enters an enhanced state, gaining physical attack and unlocking Flickering Flurry. He dashes in twice with Stupor Slash and returns to his original location on the third cast, so he sets his own path in and out.",
       "suited": "He suits players who can decide on their way back before going in. Stupor Slash returns him on the third cast, but if too much time passes between casts he cannot return, so the routine of pressing through without hesitation needs to be drilled in practice. He cannot use his ultimate without Sword Energy, so not minding the preparation before a fight is another requirement."
     }
   },
@@ -10066,24 +10066,24 @@
       "synergy": [
         {
           "hero_name": "Wang Zhaojun",
-          "reason": "Wang Zhaojun's Frigid Prison freezes enemies in place, so they cannot dodge the Misty Mountain Wang Wei conjures at the target location.",
+          "reason": "Wang Zhaojun's Frigid Prison freezes enemies in place, so they cannot dodge the Misty Mountain Mist Sage conjures at the target location.",
           "hero_id": "152"
         },
         {
           "hero_name": "Guiguzi",
-          "reason": "Guiguzi's The Animist pulls enemies to him and stuns them, so Wang Wei's Misty Mountain hits the whole group at once.",
+          "reason": "Guiguzi's The Animist pulls enemies to him and stuns them, so Mist Sage's Misty Mountain hits the whole group at once.",
           "hero_id": "189"
         }
       ],
       "counters": [
         {
           "hero_name": "Zhuangzi",
-          "reason": "Zhuangzi's Butterfly Effect grants teammates crowd control immunity, so Wang Wei's Endless River cannot pull them into the mountain.",
+          "reason": "Zhuangzi's Butterfly Effect grants teammates crowd control immunity, so Mist Sage's Endless River cannot pull them into the mountain.",
           "hero_id": "113"
         },
         {
           "hero_name": "Sima Yi",
-          "reason": "Sima Yi heals from magical damage taken, and every Wang Wei skill is magical, so the poke struggles to finish him.",
+          "reason": "Sima Yi heals from magical damage taken, and every Mist Sage skill is magical, so the poke struggles to finish him.",
           "hero_id": "137"
         }
       ],
@@ -10348,7 +10348,7 @@
     ],
     "hero_name": "Wang Wei",
     "playstyle": {
-      "style": "Wang Wei is an area-damage mage who runs Endless River through the mountain he places with Misty Mountain, pulling enemies to its center before it detonates. His ultimate, One With All, lets him control a mist hairpin across the map, damaging enemies in its path before he emerges somewhere else. His passive also lets him dodge one instance of damage once enough marks have built up.",
+      "style": "Mist Sage (Wang Wei) is an area-damage mage who runs Endless River through the mountain he places with Misty Mountain, pulling enemies to its center before it detonates. His ultimate, One With All, lets him control a mist hairpin across the map, damaging enemies in its path before he emerges somewhere else. His passive also lets him dodge one instance of damage once enough marks have built up.",
       "suited": "What decides how he plays is whether you can place the mountain and get the river into it before it detonates. If you can keep that order, his area combo comes together quickly. Skills 1 and 2 change roles while he controls the hairpin, so the mist itself also takes practice."
     }
   },
@@ -13895,24 +13895,24 @@
       "synergy": [
         {
           "hero_name": "Dun",
-          "reason": "Dun's stun and launch pin enemies in place, letting Erin fire freely from the back line.",
+          "reason": "Dun's stun and launch pin enemies in place, letting Laurel Princess fire freely from the back line.",
           "hero_id": "126"
         },
         {
           "hero_name": "Xiang Yu",
-          "reason": "Xiang Yu peels divers off Erin and cuts enemy damage output, so she survives being focused.",
+          "reason": "Xiang Yu peels divers off Laurel Princess and cuts enemy damage output, so she survives being focused.",
           "hero_id": "135"
         }
       ],
       "counters": [
         {
           "hero_name": "Lam",
-          "reason": "Lam's pull drags Erin in regardless of her slow immunity, so she cannot hold her distance.",
+          "reason": "Lam's pull drags Laurel Princess in regardless of her slow immunity, so she cannot hold her distance.",
           "hero_id": "528"
         },
         {
           "hero_name": "Mai Shiranui",
-          "reason": "Mai Shiranui's low-cooldown KACHOUSEN strips Erin's magical defense and keeps chipping her down.",
+          "reason": "Mai Shiranui's low-cooldown KACHOUSEN strips Laurel Princess's magical defense and keeps chipping her down.",
           "hero_id": "157"
         }
       ],
@@ -14165,9 +14165,9 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "In lane, Erin builds Energy with her Basic Attacks and fires an enhanced Basic Attack each time it fills. Her enhanced Basic Attack also hits enemies in its path, so firing from a spot where the minion wave and the opponent line up clears and pokes in a single shot. Full Energy also gives her a burst of speed; fire the enhanced attack while it lasts, then step back out of the opponent's reach. When Dance - Leaf Greeting hits a hero, the circle it spreads adds a slow.",
+      "earlyGame": "In lane, Laurel Princess builds Energy with her Basic Attacks and fires an enhanced Basic Attack each time it fills. Her enhanced Basic Attack also hits enemies in its path, so firing from a spot where the minion wave and the opponent line up clears and pokes in a single shot. Full Energy also gives her a burst of speed; fire the enhanced attack while it lasts, then step back out of the opponent's reach. When Dance - Leaf Greeting hits a hero, the circle it spreads adds a slow.",
       "midGame": "She moves faster while Waltz - Laurel Bloom runs, and the leaves it spends her stacks on pick out the lowest-Health enemy in range by themselves. The higher her Attack Speed, the faster she fires those leaves. Each leaf shortens Twirl - Forest Whisper's cooldown, so after the ultimate she can rebuild Energy and stacks quickly. Magical attack adds to the Movement Speed she gains and cuts the cooldown of Dance - Leaf Greeting. Her physical and magical Pierce each use the higher value, so if the magical pierce from Boots of the Arcane or Void Staff is larger, her physical damage uses it as well. If someone chases her, holding Twirl - Forest Whisper means she can back off without worrying about slows.",
-      "teamfight": "Erin keeps attacking from behind her front line and opens Waltz - Laurel Bloom once the stacks are there. The leaves choose the lowest-Health enemy in range on their own, so she can focus on keeping her distance. When someone dives her, refill Energy with Twirl - Forest Whisper for the speed boost, and head back toward her team while slows cannot stop her. Hit the chaser with Dance - Leaf Greeting so the circle slows them down. Twirl only blocks slows, so while an enemy with a stun is nearby, stand a step further back.",
+      "teamfight": "Laurel Princess keeps attacking from behind her front line and opens Waltz - Laurel Bloom once the stacks are there. The leaves choose the lowest-Health enemy in range on their own, so she can focus on keeping her distance. When someone dives her, refill Energy with Twirl - Forest Whisper for the speed boost, and head back toward her team while slows cannot stop her. Hit the chaser with Dance - Leaf Greeting so the circle slows them down. Twirl only blocks slows, so while an enemy with a stun is nearby, stand a step further back.",
       "combos": [
         {
           "title": "Stack Laurels, Then Open the Ultimate",
@@ -14195,8 +14195,8 @@
     ],
     "hero_name": "Erin",
     "playstyle": {
-      "style": "Every time her Energy fills, Erin gains a Laurel stack and her next Basic Attack is enhanced. Once she has enough Laurel stacks, her ultimate, Waltz - Laurel Bloom, unlocks. Her damage holds up as long as Basic Attacks and Twirl - Forest Whisper keep feeding Laurel stacks into the ultimate.",
-      "suited": "Playing Erin means watching two gauges, Energy and Laurel stacks, and picking the moment to open her ultimate. Energy comes from landing Basic Attacks, and her Laurel stacks lag whenever it stalls, so her damage depends on whether she can keep firing from where the opponent cannot hit back. Whether to hold Twirl - Forest Whisper for escaping or spend it on stacks is another call made on the spot."
+      "style": "Every time her Energy fills, Laurel Princess (Erin) gains a Laurel stack and her next Basic Attack is enhanced. Once she has enough Laurel stacks, her ultimate, Waltz - Laurel Bloom, unlocks. Her damage holds up as long as Basic Attacks and Twirl - Forest Whisper keep feeding Laurel stacks into the ultimate.",
+      "suited": "Playing Laurel Princess means watching two gauges, Energy and Laurel stacks, and picking the moment to open her ultimate. Energy comes from landing Basic Attacks, and her Laurel stacks lag whenever it stalls, so her damage depends on whether she can keep firing from where the opponent cannot hit back. Whether to hold Twirl - Forest Whisper for escaping or spend it on stacks is another call made on the spot."
     }
   },
   "156": {
@@ -16098,24 +16098,24 @@
       "synergy": [
         {
           "hero_name": "Kongming",
-          "reason": "Kongming's Winning Strategy hits harder the more Health the target has lost, so Wukong's opening damage feeds it.",
+          "reason": "Kongming's Winning Strategy hits harder the more Health the target has lost, so Monkey King's opening damage feeds it.",
           "hero_id": "190"
         },
         {
           "hero_name": "Heino",
-          "reason": "Heino's melee Scepter of Fate slows enemies, giving Wukong a clean run straight at them.",
+          "reason": "Heino's melee Scepter of Fate slows enemies, giving Monkey King a clean run straight at them.",
           "hero_id": "563"
         }
       ],
       "counters": [
         {
           "hero_name": "Agudo",
-          "reason": "Agudo rolls straight through hard crowd control, so Wukong's Golden Cudgel launch simply vanishes.",
+          "reason": "Agudo rolls straight through hard crowd control, so Monkey King's Golden Cudgel launch simply vanishes.",
           "hero_id": "533"
         },
         {
           "hero_name": "Gao",
-          "reason": "Gao chips away nonstop while String Bender heals him on every hit, so a diving Wukong wears out first.",
+          "reason": "Gao chips away nonstop while String Bender heals him on every hit, so a diving Monkey King wears out first.",
           "hero_id": "115"
         }
       ],
@@ -16363,9 +16363,9 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "Early on, Wukong spends most of his time clearing the jungle to build levels and items. When Furious Advance connects, his body double deals physical damage to the target, and a minion or monster low on Health is killed on the spot (Overlords and Tyrants excepted). Dashing into a camp combines moving and attacking in one cast. His base Critical Damage is modest, and while his items are thin his Basic Attacks do not reach their full weight. When he runs into the enemy jungler, whether Protective Shroud is ready decides whether to fight or back off.",
+      "earlyGame": "Early on, Monkey King spends most of his time clearing the jungle to build levels and items. When Furious Advance connects, his body double deals physical damage to the target, and a minion or monster low on Health is killed on the spot (Overlords and Tyrants excepted). Dashing into a camp combines moving and attacking in one cast. His base Critical Damage is modest, and while his items are thin his Basic Attacks do not reach their full weight. When he runs into the enemy jungler, whether Protective Shroud is ready decides whether to fight or back off.",
       "midGame": "With Eternity Blade and Shadow Ripper done, his Critical Rate goes up substantially and the crits on his Basic Attacks get heavier. Eternity Blade raises Critical Damage the higher his Critical Rate is, so the two items are worth carrying together. Gank by closing in with Furious Advance, then go from the enhanced Basic Attack into Golden Cudgel's launch. While Golden Cudgel's marks remain, every Basic Attack that lands deals extra damage. Don't spend Protective Shroud on movement; casting it as the opponent goes for their answer skill makes the brawl easier to win. Rapacious Bite stacks Physical Attack and Cooldown Reduction for every monster killed, so keep clearing camps between ganks. Furious Advance's body double deals extra damage to Overlords and Tyrants, so work a dash in when taking those objectives too.",
-      "teamfight": "Wukong goes in once your front line has started the fight and the enemy back line is less protected. Dive with Furious Advance, then after the enhanced Basic Attack launch the enemies around the target with Golden Cudgel, and keep spending marks with Basic Attacks. If Protective Shroud is still up, it can resist one enemy answer skill, which tells you whether to go for a second target.",
+      "teamfight": "Monkey King goes in once your front line has started the fight and the enemy back line is less protected. Dive with Furious Advance, then after the enhanced Basic Attack launch the enemies around the target with Golden Cudgel, and keep spending marks with Basic Attacks. If Protective Shroud is still up, it can resist one enemy answer skill, which tells you whether to go for a second target.",
       "combos": [
         {
           "title": "Weave Skills Into Enhanced Attacks",
@@ -16392,7 +16392,7 @@
       "Using a Basic Attack or skill cuts Furious Advance's leap short"
     ],
     "playstyle": {
-      "style": "Wukong's damage in the jungle comes from weaving skills and Basic Attacks together. Each skill enhances his next Basic Attack, a charge at the target that deals heavy physical damage. Resist one enemy skill with Protective Shroud and he gains brief invincibility and a shield, carrying him straight into the brawl.",
+      "style": "In the jungle, Monkey King (Wukong) gets his damage from weaving skills and Basic Attacks together. Each skill enhances his next Basic Attack, a charge at the target that deals heavy physical damage. Resist one enemy skill with Protective Shroud and he gains brief invincibility and a shield, carrying him straight into the brawl.",
       "suited": "Protective Shroud has to be up before the enemy skill arrives, so you need to read what the opponent will use and when. A correct read starts his counterattack; a wrong one leaves him one defensive tool short until the cooldown is back. His starting Critical Damage is modest, so another deciding factor is whether you can wait until items like Eternity Blade raise his crits."
     }
   },
@@ -26404,12 +26404,12 @@
       "synergy": [
         {
           "hero_name": "Lapulapu",
-          "reason": "Lapulapu launches enemies and leaves them crawling, so Pei can dash in and finish the kill uninterrupted.",
+          "reason": "Lapulapu launches enemies and leaves them crawling, so Tigerous can dash in and finish the kill uninterrupted.",
           "hero_id": "168"
         },
         {
           "hero_name": "Shouyue",
-          "reason": "Shouyue's scouting devices keep the enemy on screen, so Pei can choose exactly which fight to jump into.",
+          "reason": "Shouyue's scouting devices keep the enemy on screen, so Tigerous can choose exactly which fight to jump into.",
           "hero_id": "196"
         }
       ],
@@ -26421,7 +26421,7 @@
         },
         {
           "hero_name": "Sun Bin",
-          "reason": "Sun Bin heals back part of the damage taken during Time Flux, so Pei's burst simply gets refunded.",
+          "reason": "Sun Bin heals back part of the damage taken during Time Flux, so Tigerous's burst simply gets refunded.",
           "hero_id": "118"
         }
       ],
@@ -27063,7 +27063,7 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "Pei can switch forms with his ultimate from the start. His human-form Basic Attacks deal more extra damage the longer he keeps hitting the same target and restore Energy on each hit, so finish off monsters in human form.",
+      "earlyGame": "Tigerous can switch forms with his ultimate from the start. His human-form Basic Attacks deal more extra damage the longer he keeps hitting the same target and restore Energy on each hit, so finish off monsters in human form.",
       "midGame": "Adding Guarding Stance's shield and attack speed lets him keep up pressure from range in human form. Once the target's Health drops, switch to tiger form and pounce in from a new angle with Leaping Tiger Stance off a wall. His enhanced Basic Attacks have a time limit, so engage right after switching.",
       "teamfight": "Open in human form, firing Striker Stance's Inner Energy from the back and kiting while keeping Guarding Stance's shield up. Neither form is especially durable, so avoid diving into a clump of enemies as a tiger. Once enemy crowd control is spent and a wounded back-liner is in sight, switch to tiger form and close in with Leaping Tiger Stance from a wall on the flank. After the kill, return to human form with Human Form and reset his distance, all as one sequence.",
       "combos": [
@@ -27092,7 +27092,7 @@
       "His enhanced Basic Attacks have a time limit and expire if he lingers on a wall too long"
     ],
     "playstyle": {
-      "style": "Switching between human form and tiger form with his ultimate is how Pei, a jungle assassin, fights. In human form his Basic Attack range is longer, and Striker Stance's Inner Energy chips distant enemies. In tiger form his physical attack, defenses and movement speed rise, and he goes for the kill with Leaping Tiger Stance's pounce and Roaring Tiger Stance's swipe.",
+      "style": "Switching between human form and tiger form with his ultimate is how Tigerous (Pei), a jungle assassin, fights. In human form his Basic Attack range is longer, and Striker Stance's Inner Energy chips distant enemies. In tiger form his physical attack, defenses and movement speed rise, and he goes for the kill with Leaping Tiger Stance's pounce and Roaring Tiger Stance's swipe.",
       "suited": "He suits players who enjoy judging when to switch forms based on distance to the enemy. He needs the habit of checking the target's remaining Health before switching. Leaping Tiger Stance can latch onto terrain to change direction, so learn where the walls are, too."
     }
   },
@@ -29524,7 +29524,7 @@
         {
           "hero_name": "Hou Yi",
           "hero_id": "169",
-          "reason": "Hou Yi has no movement skill and struggles to escape divers on his own. While Dunshan shelters him, Dunshan's Basic Attacks turn ranged and slow each enemy they hit as it closes in."
+          "reason": "Hou Yi has no movement skill and struggles to escape divers on his own. While Shield Eternal shelters him, Shield Eternal's Basic Attacks turn ranged and slow each enemy they hit as it closes in."
         },
         {
           "hero_name": "Wang Zhaojun",
@@ -29536,7 +29536,7 @@
         {
           "hero_name": "Garo",
           "hero_id": "508",
-          "reason": "Garo's Basic Attacks and skills deal 50% extra damage against shields, so she strips the shields Dunshan hands out with Bastion quickly."
+          "reason": "Garo's Basic Attacks and skills deal 50% extra damage against shields, so she strips the shields Shield Eternal hands out with Bastion quickly."
         },
         {
           "hero_name": "Zhuangzi",
@@ -29746,19 +29746,19 @@
       }
     },
     "strategy": {
-      "earlyGame": "Most of Dunshan's early casts are Bastion on whichever teammate he joins. The shield is split in inverse proportion to the two heroes' Health, so the more worn-down ally gets more of it. The teammate steers while sheltered, and Dunshan's job becomes slowing enemies with his ranged Basic Attacks. Holding the button extends the attack's reach and lets you pick its direction, so aim at the feet of whoever is chasing your ally. When you want to toss an enemy hero, use Collision Course before you shelter.",
-      "midGame": "Bastion has two uses: shelter when moving with the team, turret when holding a tower. As a turret he is untargetable, restores Health to himself and the tower, and shields the tower. It works on any tower ruins too, so the remains of an enemy tower you just took can serve as a foothold. Collision Course charges forward and throws enemy heroes behind Dunshan, so charging with your team at your back drops the target among them. The charge stops at the first enemy hero it touches, so check that nobody stands between you and the one you want. More extra Health means a bigger Bastion shield and more extra damage from Moving Mountain.",
-      "teamfight": "Open by sheltering the teammate most likely to be focused. After a short while Dunshan can end the shelter himself, and part of the cooldown comes back depending on how long it lasted. Point Allshield at divers. He slams with crowd control immunity and pushes them back, and the shield that travels forward then launches enemies and knocks down projectiles, so lay it across the path of shots headed for your backline. Before the fight starts, a Collision Course that throws one enemy hero into your team is another way in.",
+      "earlyGame": "Most of Shield Eternal's early casts are Bastion on whichever teammate he joins. The shield is split in inverse proportion to the two heroes' Health, so the more worn-down ally gets more of it. The teammate steers while sheltered, and Shield Eternal's job becomes slowing enemies with his ranged Basic Attacks. Holding the button extends the attack's reach and lets you pick its direction, so aim at the feet of whoever is chasing your ally. When you want to toss an enemy hero, use Collision Course before you shelter.",
+      "midGame": "Bastion has two uses: shelter when moving with the team, turret when holding a tower. As a turret he is untargetable, restores Health to himself and the tower, and shields the tower. It works on any tower ruins too, so the remains of an enemy tower you just took can serve as a foothold. Collision Course charges forward and throws enemy heroes behind Shield Eternal, so charging with your team at your back drops the target among them. The charge stops at the first enemy hero it touches, so check that nobody stands between you and the one you want. More extra Health means a bigger Bastion shield and more extra damage from Moving Mountain.",
+      "teamfight": "Open by sheltering the teammate most likely to be focused. After a short while Shield Eternal can end the shelter himself, and part of the cooldown comes back depending on how long it lasted. Point Allshield at divers. He slams with crowd control immunity and pushes them back, and the shield that travels forward then launches enemies and knocks down projectiles, so lay it across the path of shots headed for your backline. Before the fight starts, a Collision Course that throws one enemy hero into your team is another way in.",
       "combos": [
         {
           "title": "Shelter and Shove",
           "sequence": "Skill 1 (Bastion: shelter a teammate) → Basic Attack (hold to set range and direction) → Skill 2 (Collision Course: push enemies aside)",
-          "description": "Once the shelter is up, the teammate handles movement, so Dunshan can put all his attention on charging and aiming his Basic Attacks. Collision Course used now does not toss heroes; it shoves enemies out of his path instead. That makes it the tool for clearing anyone who closes in on the teammate he is protecting."
+          "description": "Once the shelter is up, the teammate handles movement, so Shield Eternal can put all his attention on charging and aiming his Basic Attacks. Collision Course used now does not toss heroes; it shoves enemies out of his path instead. That makes it the tool for clearing anyone who closes in on the teammate he is protecting."
         },
         {
           "title": "Slow, Then Toss",
           "sequence": "Skill 3 (Allshield: knockback and slow) → Skill 2 (Collision Course: charge and toss behind)",
-          "description": "The Allshield slam knocks enemies back and slows them, and crowd control cannot stop Dunshan while he casts it. Charging a slowed hero with Collision Course lets him grab them before they get away. The target lands behind him, so charging with your team at his back delivers them right in front of your allies."
+          "description": "The Allshield slam knocks enemies back and slows them, and crowd control cannot stop Shield Eternal while he casts it. Charging a slowed hero with Collision Course lets him grab them before they get away. The target lands behind him, so charging with your team at his back delivers them right in front of your allies."
         },
         {
           "title": "Tower Turret",
@@ -29782,7 +29782,7 @@
     "hero_name": "Dunshan",
     "playstyle": {
       "style": "A support whose Bastion becomes a shared shield when cast on a teammate and a turret when cast on a tower. His other pillar is Collision Course: he picks up enemy heroes in front of him, throws them behind him, and their landing stuns nearby enemies.",
-      "suited": "While Bastion shelters a teammate, the teammate does the walking and Dunshan focuses on aiming and charging his Basic Attacks. Whether you can give up steering for those stretches decides whether he suits you. If you want the toss, you also need the habit of using Collision Course before Bastion, not during it."
+      "suited": "While Bastion shelters a teammate, the teammate does the walking and Shield Eternal (Dunshan) focuses on aiming and charging his Basic Attacks. Whether you can give up steering for those stretches decides whether he suits you. If you want the toss, you also need the habit of using Collision Course before Bastion, not during it."
     }
   },
   "510": {
@@ -31448,24 +31448,24 @@
       "synergy": [
         {
           "hero_name": "Guiguzi",
-          "reason": "Guiguzi pulls enemies in and holds them still, so Haya's Crescent Wave and Wayward Rays both land.",
+          "reason": "Guiguzi pulls enemies in and holds them still, so Evernight Aspiration's Crescent Wave and Wayward Rays both land.",
           "hero_id": "189"
         },
         {
           "hero_name": "Nakoruru",
-          "reason": "Nakoruru's charge slows the enemies it hits, so a hero Haya links to cannot get far enough away to break Moonscape Mirage's link.",
+          "reason": "Nakoruru's charge slows the enemies it hits, so a hero Evernight Aspiration links to cannot get far enough away to break Moonscape Mirage's link.",
           "hero_id": "162"
         }
       ],
       "counters": [
         {
           "hero_name": "Arli",
-          "reason": "Arli blinks away and snaps back to her parasol, breaking Haya's Moonscape Mirage link.",
+          "reason": "Arli blinks away and snaps back to her parasol, breaking Evernight Aspiration's Moonscape Mirage link.",
           "hero_id": "199"
         },
         {
           "hero_name": "Donghuang",
-          "reason": "Donghuang's suppression locks Haya out of Moonscape Mirage and her shield, leaving her no way out.",
+          "reason": "Donghuang's suppression locks Evernight Aspiration out of Moonscape Mirage and her shield, leaving her no way out.",
           "hero_id": "187"
         }
       ],
@@ -31707,7 +31707,7 @@
     },
     "strategy": {
       "earlyGame": "Her main poke is landing Crescent Wave's beam from as far away as it reaches, then hitting the marked target again to add true damage. While crystals remain she can chain Crescent Wave and Wayward Rays, but once they are used up both go on full cooldown. Wayward Rays comes with a shield and a speed boost, so keep one cast in reserve for escaping when the enemy jungler might be near. Until she has her ultimate, don't overextend; fight by turning back opponents who walk up to her with the marked stun.",
-      "midGame": "Once she learns Moonscape Mirage, she can cut a chosen target off from their team. Move with your jungler and link enemies who come to take vision or a mid laner left alone. If the link holds, you both enter the mirage, and the shortened cooldowns let her pour Wayward Rays' stuns and Crescent Wave's true damage onto them. Inside the mirage, Crescent Wave rebounds off walls, and if the returning beam hits Haya, she recovers Health. A beam that has rebounded deals reduced damage, so land the first pass on the target. The link breaks with distance, so targets who have just used a movement skill are easier to keep tethered. Linking a sturdy frontliner can leave her unable to finish them inside, so choose carefully.",
+      "midGame": "Once she learns Moonscape Mirage, she can cut a chosen target off from their team. Move with your jungler and link enemies who come to take vision or a mid laner left alone. If the link holds, you both enter the mirage, and the shortened cooldowns let her pour Wayward Rays' stuns and Crescent Wave's true damage onto them. Inside the mirage, Crescent Wave rebounds off walls, and if the returning beam hits Evernight Aspiration, she recovers Health. A beam that has rebounded deals reduced damage, so land the first pass on the target. The link breaks with distance, so targets who have just used a movement skill are easier to keep tethered. Linking a sturdy frontliner can leave her unable to finish them inside, so choose carefully.",
       "teamfight": "Don't walk in from the front; stay behind your front line, hand out marks, and keep Wayward Rays' shield in reserve. When an enemy assassin dives your back line, link them with Moonscape Mirage and take them into the mirage, away from your allies. Recasting it inside dashes her in the direction you choose, and if she hits the edge of the mirage she comes out the other side, so she can reset her distance from that enemy. On offense, stop an enemy who stepped too far forward with the marked stun from Crescent Wave and Wayward Rays, and finish them with your team. Her area damage is weak, so she does more by focusing one target than by firing into a crowd.",
       "combos": [
         {
@@ -31740,7 +31740,7 @@
       "Once the crystals are spent, Crescent Wave and Wayward Rays go on full cooldown"
     ],
     "playstyle": {
-      "style": "Haya is a mage who spends three moon crystals to chain Crescent Wave and Wayward Rays, stacking true damage and stuns on marked targets. Once the crystals are used up, both skills go on full cooldown and her next basic attack becomes an enhanced attack that fires orbs. Her ultimate, Moonscape Mirage, pulls her and a linked target into a mirage of their own, where her skills come back faster.",
+      "style": "Evernight Aspiration (Haya) is a mage who spends three moon crystals to chain Crescent Wave and Wayward Rays, stacking true damage and stuns on marked targets. Once the crystals are used up, both skills go on full cooldown and her next basic attack becomes an enhanced attack that fires orbs. Her ultimate, Moonscape Mirage, pulls her and a linked target into a mirage of their own, where her skills come back faster.",
       "suited": "You build each sequence while tracking how many crystals remain and who carries a mark. If you enjoy learning the routine of marking and picking off one target at a time, the speed at which she wears down a chosen target is rewarding. You also need to plan where to spend the wait after the crystals run out, so there is a fair amount to learn."
     }
   },
@@ -36344,24 +36344,24 @@
       "synergy": [
         {
           "hero_name": "Diaochan",
-          "reason": "Diaochan needs repeated hits to build her marks, and Ata's Ghost Ship wall pens enemies in place.",
+          "reason": "Diaochan needs repeated hits to build her marks, and White Anchor's Ghost Ship wall pens enemies in place.",
           "hero_id": "141"
         },
         {
           "hero_name": "Xiao Qiao",
-          "reason": "Xiao Qiao's Meteor Storm keeps raining on whoever is nearby, and Ata's Sea Anchor slow keeps them there.",
+          "reason": "Xiao Qiao's Meteor Storm keeps raining on whoever is nearby, and White Anchor's Sea Anchor slow keeps them there.",
           "hero_id": "106"
         }
       ],
       "counters": [
         {
           "hero_name": "Shouyue",
-          "reason": "Shouyue's Wild Wind scales off max Health, so the more Health Ata stacks, the harder it hits.",
+          "reason": "Shouyue's Wild Wind scales off max Health, so the more Health White Anchor stacks, the harder it hits.",
           "hero_id": "196"
         },
         {
           "hero_name": "Lady Sun",
-          "reason": "Lady Sun's rolls come back faster with every Basic Attack she lands, so Ata struggles to close the gap.",
+          "reason": "Lady Sun's rolls come back faster with every Basic Attack she lands, so White Anchor struggles to close the gap.",
           "hero_id": "111"
         }
       ],
@@ -36588,9 +36588,9 @@
       "is_ultimate": true
     },
     "strategy": {
-      "earlyGame": "Ata holds the clash lane while chipping minions as a group with Wavewalking. Wavewalking deals extra damage to minions, so it also helps clear waves. Health he has lost comes back partly when he hits the opponent, so hitting back right after taking damage keeps his losses small. If he can drive the opponent against a wall beside the lane, hitting the wall with Sea Anchor's anchor gives him a stun. His buffered Health diminishes over time, so back off without forcing it when there is no chance to hit back.",
-      "midGame": "Ata is the one who dives first in small fights. Wavewalking deals damage on both landings, launches on the second, and makes him immune to crowd control while in use, so he can reach back-liners without worrying about enemy crowd control. The enhanced basic attack after Sea Anchor pulls the target in front of him, so he can smash them into a wall, pull them in and set up his team's focus fire. In fights over Shadow Tyrant or Shadow Overlord, Ghost Ship's wall is where his engages start. It raises a cone-shaped wall heroes cannot pass, so placing it between the enemy front line and back line lets his team hit only one side. In the narrow paths in front of the bosses, the longer detour makes the wall more effective. Leap at the separated enemy damage dealer with Wavewalking and have his team's damage follow the launch from the second landing.",
-      "teamfight": "Dive at the front as your team engages, and treat taking hits as his job. His buffered Health comes back the more he hits enemy heroes, so the center of the brawl is where Ata holds on best. Using the crowd control immunity of Wavewalking and Ghost Ship in turn lets him cut off the enemy's escape and reinforcements with the wall without being stopped. The wall can be angled to trap enemies or to shut out reinforcements. Watch where his teammates are and choose the angle that gives them the most room to move.",
+      "earlyGame": "White Anchor holds the clash lane while chipping minions as a group with Wavewalking. Wavewalking deals extra damage to minions, so it also helps clear waves. Health he has lost comes back partly when he hits the opponent, so hitting back right after taking damage keeps his losses small. If he can drive the opponent against a wall beside the lane, hitting the wall with Sea Anchor's anchor gives him a stun. His buffered Health diminishes over time, so back off without forcing it when there is no chance to hit back.",
+      "midGame": "White Anchor is the one who dives first in small fights. Wavewalking deals damage on both landings, launches on the second, and makes him immune to crowd control while in use, so he can reach back-liners without worrying about enemy crowd control. The enhanced basic attack after Sea Anchor pulls the target in front of him, so he can smash them into a wall, pull them in and set up his team's focus fire. In fights over Shadow Tyrant or Shadow Overlord, Ghost Ship's wall is where his engages start. It raises a cone-shaped wall heroes cannot pass, so placing it between the enemy front line and back line lets his team hit only one side. In the narrow paths in front of the bosses, the longer detour makes the wall more effective. Leap at the separated enemy damage dealer with Wavewalking and have his team's damage follow the launch from the second landing.",
+      "teamfight": "Dive at the front as your team engages, and treat taking hits as his job. His buffered Health comes back the more he hits enemy heroes, so the center of the brawl is where White Anchor holds on best. Using the crowd control immunity of Wavewalking and Ghost Ship in turn lets him cut off the enemy's escape and reinforcements with the wall without being stopped. The wall can be angled to trap enemies or to shut out reinforcements. Watch where his teammates are and choose the angle that gives them the most room to move.",
       "combos": [
         {
           "title": "Smash Them Into a Wall, Then Chain",
@@ -36616,7 +36616,7 @@
       "A badly angled wall can shut his own teammates out"
     ],
     "playstyle": {
-      "style": "Ata is a tank who stands at the front while winning back lost Health by hitting enemies. Damage he takes is stored in a buffer for a while, and dealing damage to enemies during that time recovers part of it. He smashes enemies into walls with his anchor, and his ultimate, Ghost Ship, raises a wall that heroes cannot pass, dividing the battlefield.",
+      "style": "White Anchor (Ata) is a tank who stands at the front while winning back lost Health by hitting enemies. Damage he takes is stored in a buffer for a while, and dealing damage to enemies during that time recovers part of it. He smashes enemies into walls with his anchor, and his ultimate, Ghost Ship, raises a wall that heroes cannot pass, dividing the battlefield.",
       "suited": "He suits players who prefer hitting back to hold on rather than absorbing damage passively. His buffered Health diminishes over time, so he needs to decide quickly to hit back after taking damage. A badly angled wall can shut his own teammates out, so working out the angle before the fight is also essential."
     }
   },
@@ -36966,11 +36966,6 @@
         }
       ],
       "counters": [
-        {
-          "hero_name": "Butterfly",
-          "reason": "Butterfly's Death Dealer cuts Basic Attack damage, so Heino's melee scepter swings barely hurt her.",
-          "hero_id": "646"
-        },
         {
           "hero_name": "Zhang Fei",
           "reason": "Zhang Fei carries a huge shield from Unbridled Outburst for so long that Heino cannot chew through him.",

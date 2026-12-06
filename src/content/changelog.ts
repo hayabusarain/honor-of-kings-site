@@ -24,8 +24,8 @@ export type ChangelogEntry = {
 export const CHANGELOG: ChangelogEntry[] = [
   {
     date: '2026-12-07',
-    ja: '11月17日アップデートで調整された8体（バタフライ・扁鵲・韓信・魯班7号・ルアンナ・イージス・張飛・元流の子（サポート））のスキルの説明と数値を、ゲーム内の表示に合わせました。これで日本語ページの「スキルは反映待ち」の注記はすべて外れています。作り直されたバタフライと扁鵲の解説は書き直しました。12月3日に改修された孫悟空・ミーユエ・溟月・エリンの解説も今のスキルに合わせ、相性欄で改修前の仕様を前提にしていた文を直しています。',
-    en: 'The skills of Wukong, Mi Yue, Erin and Haya, reworked in the December 3 update, now match the in-game display, and their write-ups have been rewritten to fit. Skill values for Han Xin, Luban No.7, Luara, Dunshan, Zhang Fei and Flowborn (Roamer) now include the November 17 changes. Matchup notes that relied on the old versions of these skills were also fixed. Butterfly and Dr Bian, reworked on November 17, still show a note that their English skill text is not yet updated.',
+    ja: '11月17日アップデートで調整された8体（バタフライ・扁鵲・韓信・魯班7号・ルアンナ・イージス・張飛・元流の子（サポート））のスキルの説明と数値を、ゲーム内の表示に合わせました。これで日本語ページの「スキルは反映待ち」の注記はすべて外れています。作り直されたバタフライと扁鵲の解説は書き直しました。12月3日に改修された孫悟空・ミーユエ・溟月・エリンの解説も今のスキルに合わせ、相性欄で改修前の仕様を前提にしていた文を直しています。張飛の魔神形態のスキル名とタグも載せ、形態を切り替えるとタグも切り替わるようにしました。',
+    en: 'The skills of Wukong, Mi Yue, Erin and Haya, reworked in the December 3 update, now match the in-game display, and their write-ups have been rewritten to fit. Skill values for Han Xin, Luban No.7, Luara, Dunshan, Zhang Fei and Flowborn (Roamer) now include the November 17 changes. Matchup notes that relied on the old versions of these skills were also fixed. Butterfly and Dr Bian, reworked on November 17, still show a note that their English skill text is not yet updated. For nine heroes whose skill text uses an in-game title, such as Laurel Princess for Erin, the write-ups now use that title too, and switching forms now also switches the skill tags.',
     path: '/heroes',
   },
   {
