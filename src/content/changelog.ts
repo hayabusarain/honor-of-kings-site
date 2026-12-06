@@ -23,6 +23,12 @@ export type ChangelogEntry = {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: '2026-12-07',
+    ja: '12月3日アップデートでスキルが作り直された孫悟空・ミーユエ・溟月・エリンの日本語の解説を、今のスキルに合わせて書き直しました。アーサー・カイザー・妲己の相性欄にあった、改修前のミーユエと孫悟空を前提にした文も直しています。',
+    en: 'No changes to the English pages. The Japanese write-ups for Wukong, Mi Yue, Haya and Erin now match their reworked skills. The English write-ups will be updated together with their skill text.',
+    path: '/heroes',
+  },
+  {
     date: '2026-12-06',
     ja: '12月3日アップデートで調整された8体（孫悟空・ミーユエ・エリン・鬼谷子・タイガー・溟月・アタ・李白）のスキルの説明と数値を、ゲーム内の表示に合わせました。日本語ページの「スキルは反映待ち」の注記は8体とも外しています。英語ページは、数値だけが変わった鬼谷子・タイガー・アタ・李白を直しました。仕組みごと変わった孫悟空・ミーユエ・エリン・溟月は、英語ページに注記を残しています。',
     en: 'The skill descriptions and values of the eight heroes adjusted in the December 3 update now match the in-game display in Japanese. In English, Guiguzi, Pei, Ata and Li Bai, whose changes were numbers only, are updated. Wukong, Mi Yue, Erin and Haya had mechanics changes, and their English skill text still shows the note that it is not yet updated.',
