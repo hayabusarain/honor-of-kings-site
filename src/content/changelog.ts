@@ -23,6 +23,12 @@ export type ChangelogEntry = {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: '2026-12-06',
+    ja: '12月3日アップデートで調整された8体（孫悟空・ミーユエ・エリン・鬼谷子・タイガー・溟月・アタ・李白）のスキルの説明と数値を、ゲーム内の表示に合わせました。日本語ページの「スキルは反映待ち」の注記は8体とも外しています。英語ページは、数値だけが変わった鬼谷子・タイガー・アタ・李白を直しました。仕組みごと変わった孫悟空・ミーユエ・エリン・溟月は、英語ページに注記を残しています。',
+    en: 'The skill descriptions and values of the eight heroes adjusted in the December 3 update now match the in-game display in Japanese. In English, Guiguzi, Pei, Ata and Li Bai, whose changes were numbers only, are updated. Wukong, Mi Yue, Erin and Haya had mechanics changes, and their English skill text still shows the note that it is not yet updated.',
+    path: '/heroes',
+  },
+  {
     date: '2026-12-03',
     ja: 'Tier表と勝率・出現率・BAN率を、公式「HoK Camp」の11月27日版に更新し、5レーンの講評を書き直しました。11月17日アップデートの後の集計なので、その9体の「統計は調整前」の注記は外しています。12月3日アップデートも載せました。調整された孫悟空・ミーユエ・エリン・鬼谷子・タイガー・溟月・アタ・李白の8体には、「統計は調整前」「スキルは反映待ち」の注記を出しています。',
     en: 'The tier list and win, pick and ban rates now use the official HoK Camp data from November 27, and the commentary for all five lanes has been rewritten. That data comes after the November 17 update, so the nine heroes it adjusted no longer carry the pre-patch statistics note. The December 3 update is also listed now. The eight heroes it adjusts, Wukong, Mi Yue, Erin, Guiguzi, Pei, Haya, Ata and Li Bai, show notes that their statistics predate it and their skills are not yet updated.',

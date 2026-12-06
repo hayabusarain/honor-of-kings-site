@@ -8306,7 +8306,7 @@
         "Damage",
         "Enfeeble"
       ],
-      "description": "Li Bai conjures a Green Lotus Sword Formation around himself, dealing 200 (200 + 65% extra physical attack) physical damage to nearby enemies.\nThe sword formation deals 325 (325 + 115% extra physical attack) physical damage to enemies touching its edge, while inflicting extreme slow for 1s and reducing their defense by 150 for 3s.\nWhile creating the formation, Li Bai removes all debuffs from himself and becomes untargetable.\nWhen he is inside the sword formation, he has a 10% chance to dodge Basic Attacks from enemies inside the formation (doubled for Basic Attacks dealt from outside the formation).",
+      "description": "Li Bai conjures a Green Lotus Sword Formation around himself, dealing 185 (185 + 60% extra physical attack) physical damage to nearby enemies.\nThe sword formation deals 300 (300 + 100% extra physical attack) physical damage to enemies touching its edge, while inflicting extreme slow for 1s and reducing their defense by 150 for 3s.\nWhile creating the formation, Li Bai removes all debuffs from himself and becomes untargetable.\nWhen he is inside the sword formation, he has a 10% chance to dodge Basic Attacks from enemies inside the formation (doubled for Basic Attacks dealt from outside the formation).",
       "table": {
         "headers": [
           "Lvl 1",
@@ -8331,12 +8331,12 @@
           {
             "label": "Base Damage",
             "values": [
-              "200",
-              "240",
-              "280",
-              "320",
-              "360",
-              "400"
+              "185",
+              "222",
+              "259",
+              "296",
+              "333",
+              "370"
             ]
           },
           {
@@ -8353,12 +8353,12 @@
           {
             "label": "Edge Damage",
             "values": [
-              "325",
-              "390",
-              "455",
-              "520",
-              "585",
-              "650"
+              "300",
+              "360",
+              "420",
+              "480",
+              "540",
+              "600"
             ]
           },
           {
@@ -22755,7 +22755,7 @@
         "Shield",
         "Damage"
       ],
-      "description": "Guiguzi summons a large number of spriteflies that surround him, dealing 100 (100 + 15% magical attack) magical damage every 0.5s for 2s to enemies within range, after which he pulls them in and stuns them for 1s, dealing 400 (400 + 60% magical attack) magical damage. If an enemy hero is hit, Guiguzi and teammates within range gain a shield that negates 600 (600 + 120% magical attack) damage.",
+      "description": "Guiguzi summons a large number of spriteflies that surround him, dealing 110 (110 + 17% magical attack) magical damage every 0.5s for 2s to enemies within range, after which he pulls them in and stuns them for 1s, dealing 440 (440 + 65% magical attack) magical damage. If an enemy hero is hit, Guiguzi and teammates within range gain a shield that negates 600 (600 + 120% magical attack) damage.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -22780,12 +22780,12 @@
           {
             "label": "Base Damage",
             "values": [
-              "100",
-              "120",
-              "140",
-              "160",
-              "180",
-              "200"
+              "110",
+              "132",
+              "154",
+              "176",
+              "198",
+              "220"
             ]
           },
           {
@@ -26493,7 +26493,7 @@
     },
     "passive": {
       "name": "Blast / Beastly Instincts",
-      "description": "While in human form, Pei's Basic Attack range is increased and each Basic Attack restores 5 Energy to him. His Basic Attack also deals an extra 20 magical damage. This extra damage can stack up to 3 times when attacking the same target within 3s.",
+      "description": "While in human form, Pei's Basic Attack range is increased and each Basic Attack restores 5 Energy to him. His Basic Attack also deals an extra 30 (30 + 7% extra physical attack) magical damage. This extra damage can stack up to 3 times when attacking the same target within 3s.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -26503,8 +26503,8 @@
           {
             "label": "Extra Damage",
             "values": [
-              "20",
-              "100"
+              "30",
+              "60"
             ]
           }
         ]
@@ -26524,7 +26524,7 @@
             "Enhance",
             "Damage"
           ],
-          "description": "While in human form, Pei's Basic Attack range is increased and each Basic Attack restores 5 Energy to him. His Basic Attack also deals an extra 20 magical damage. This extra damage can stack up to 3 times when attacking the same target within 3s.",
+          "description": "While in human form, Pei's Basic Attack range is increased and each Basic Attack restores 5 Energy to him. His Basic Attack also deals an extra 30 (30 + 7% extra physical attack) magical damage. This extra damage can stack up to 3 times when attacking the same target within 3s.",
           "table": {
             "headers": [
               "Lvl 1",
@@ -26534,8 +26534,8 @@
               {
                 "label": "Extra Damage",
                 "values": [
-                  "20",
-                  "100"
+                  "30",
+                  "60"
                 ]
               }
             ]
@@ -26596,7 +26596,7 @@
         {
           "form_name": "Human Form",
           "skill_name": "Striker Stance",
-          "cooldown_text": "CD: 8s | Energy: 40",
+          "cooldown_text": "CD: 7.5s | Energy: 40",
           "tags": [
             "Slow",
             "Damage"
@@ -26615,11 +26615,11 @@
               {
                 "label": "Cooldown",
                 "values": [
-                  "8",
-                  "7.6",
+                  "7.5",
                   "7.2",
-                  "6.8",
-                  "6.4",
+                  "6.9",
+                  "6.6",
+                  "6.3",
                   "6"
                 ]
               },
@@ -26694,11 +26694,11 @@
           {
             "label": "Cooldown",
             "values": [
-              "8",
-              "7.6",
+              "7.5",
               "7.2",
-              "6.8",
-              "6.4",
+              "6.9",
+              "6.6",
+              "6.3",
               "6"
             ]
           },
@@ -26731,8 +26731,8 @@
         "Slow",
         "Damage"
       ],
-      "cooldown_text": "CD: 8s | Energy: 40",
-      "cd": "8s",
+      "cooldown_text": "CD: 7.5s | Energy: 40",
+      "cd": "7.5s",
       "mana_cost": "Energy Cost: 40"
     },
     "skill2": {
@@ -26742,7 +26742,7 @@
         {
           "form_name": "Human Form",
           "skill_name": "Guarding Stance",
-          "cooldown_text": "CD: 8s | Energy: 50",
+          "cooldown_text": "CD: 8s | Energy: 45",
           "tags": [
             "Shield",
             "Enhance",
@@ -26798,7 +26798,7 @@
         {
           "form_name": "Tiger Form",
           "skill_name": "Leaping Tiger Stance",
-          "cooldown_text": "CD: 7s | Energy: 50",
+          "cooldown_text": "CD: 7s | Energy: 45",
           "tags": [
             "Movement",
             "Damage"
@@ -26913,9 +26913,9 @@
         "Enhance",
         "Damage"
       ],
-      "cooldown_text": "CD: 8s | Energy: 50",
+      "cooldown_text": "CD: 8s | Energy: 45",
       "cd": "8s",
-      "mana_cost": "Energy Cost: 50"
+      "mana_cost": "Energy Cost: 45"
     },
     "skill3": {
       "name": "Tiger Form / Human Form",
@@ -36420,7 +36420,7 @@
         "Immunity",
         "Damage"
       ],
-      "description": "Ata leaps and slams his anchor into the ground, dealing 460 (460 + 13% extra Health) physical damage. He then bounces forward, dealing the same amount of physical damage and launching enemies within range for 0.5s.\nIf he hits multiple enemies, the damage is reduced by 20% for each additional enemy, down to 60% of the initial damage. Deals 30% extra damage to minions.\nAfter the bounce, he rolls in the target direction. He gains crowd control immunity while using this skill.",
+      "description": "Ata leaps and slams his anchor into the ground, dealing 435 (435 + 12% extra Health) physical damage. He then bounces forward, dealing the same amount of physical damage and launching enemies within range for 0.5s.\nIf he hits multiple enemies, the damage is reduced by 20% for each additional enemy, down to 60% of the initial damage. Deals 30% extra damage to minions.\nAfter the bounce, he rolls in the target direction. He gains crowd control immunity while using this skill.",
       "table": {
         "headers": [
           "Lvl 1",
@@ -36445,12 +36445,12 @@
           {
             "label": "Base Damage",
             "values": [
-              "460",
-              "552",
-              "644",
-              "736",
-              "828",
-              "920"
+              "435",
+              "522",
+              "609",
+              "696",
+              "783",
+              "870"
             ]
           }
         ]

@@ -1331,7 +1331,9 @@ export function HeroDetailClient({ profile, baseStats, campStats, statsDiff, her
             {/* 書き起こしが追いついていないヒーローだけ、反映待ちであることを明示する。
                 全員分が済むと JSON 側が空配列になり never[] と推論されるため、型を明示する。
                 以前は見出しの中に10pxの札で置いていた。14pxにすると390pxで見出しの横に入らないので、見出しの下に出す */}
-            {(dataFreshness.skillData.pendingHeroIds as string[]).includes(numericHeroId) && (
+            {/* 英語は pendingHeroIdsEn を見る。仕組みが変わったスキルは英語の画面が要るので、
+                日本語だけ先に書き起こした体は英語ページにだけ注記が残る（2026-12-06〜） */}
+            {((locale === 'ja' ? dataFreshness.skillData.pendingHeroIds : dataFreshness.skillData.pendingHeroIdsEn) as string[]).includes(numericHeroId) && (
               <p className="mt-2 w-fit text-sm font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-lg">
                 {locale === 'ja'
                   ? `${dataFreshness.skillData.pendingPatchJa}の調整は反映待ちです`
